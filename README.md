@@ -17,7 +17,7 @@ Or just open `index.html` in your browser.
 ## Pages
 
 - `index.html` — home
-- `artist-keyo.html`, `artist-dario.html`, `artist-marta.html` — artists
+- `artist-keyo.html`, `artist-dario.html`, `artist-marta.html`, `artist-andrew.html` — artists
 - `academy.html` — academy
 - `css/` — styles · `js/` — scripts · `img/` — gallery
 

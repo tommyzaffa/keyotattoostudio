@@ -18,11 +18,11 @@
 <meta property="og:title" content="Dario Schiavone — Keyo Tattoo Studio" />
 <meta property="og:description" content="Resident artist. Line work, mandala, blackwork e semi realism. Keyo Tattoo Studio, Locarno." />
 <meta property="og:url" content="https://keyotattoostudio.ch/artist-dario.html" />
-<meta property="og:image" content="https://keyotattoostudio.ch/img/IMG_3039-2-scaled.jpg" />
+<meta property="og:image" content="https://keyotattoostudio.ch/img/dario_tattoo/IMG_6596.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Dario Schiavone — Keyo Tattoo Studio" />
 <meta name="twitter:description" content="Resident artist. Line work, mandala, blackwork e semi realism." />
-<meta name="twitter:image" content="https://keyotattoostudio.ch/img/IMG_3039-2-scaled.jpg" />
+<meta name="twitter:image" content="https://keyotattoostudio.ch/img/dario_tattoo/IMG_6596.jpg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet" />
@@ -70,16 +70,44 @@
 <section class="solid">
   <div class="section-inner">
     <div class="section-head"><span class="section-num">Portfolio</span><h2 class="section-title">Selected Work</h2></div>
-    <div class="gallery">
-      <div class="g-item reveal" data-src="img/IMG_3039-2-scaled.jpg"><img src="img/IMG_3039-2-scaled.jpg" alt="" loading="lazy" /></div>
-      <div class="g-item reveal" data-src="img/IMG_3020-2-scaled.jpg"><img src="img/IMG_3020-2-scaled.jpg" alt="" loading="lazy" /></div>
-      <div class="g-item reveal" data-src="img/IMG_3021-2-scaled.jpg"><img src="img/IMG_3021-2-scaled.jpg" alt="" loading="lazy" /></div>
-      <div class="g-item reveal" data-src="img/IMG_3026-2-1-scaled.jpg"><img src="img/IMG_3026-2-1-scaled.jpg" alt="" loading="lazy" /></div>
-      <div class="g-item reveal" data-src="img/474692783_972399624953879_659628168663353016_n.jpg"><img src="img/474692783_972399624953879_659628168663353016_n.jpg" alt="" loading="lazy" /></div>
-      <div class="g-item reveal" data-src="img/IMG_3019-2.jpg"><img src="img/IMG_3019-2.jpg" alt="" loading="lazy" /></div>
-    </div>
+    <div class="mm-grid" id="mmGrid"></div>
+    <div class="mm-more-wrap"><button type="button" class="btn" id="mmMore" style="display:none">Carica altro</button></div>
   </div>
 </section>
+
+<div class="mm-lb" id="mmLb" aria-hidden="true">
+  <button class="mm-lb-close" id="mmLbClose" aria-label="Chiudi">×</button>
+  <button class="mm-lb-prev" id="mmLbPrev" aria-label="Precedente">‹</button>
+  <button class="mm-lb-next" id="mmLbNext" aria-label="Successivo">›</button>
+  <img id="mmLbImg" class="mm-hide" src="" alt="" />
+  <video id="mmLbVideo" class="mm-hide" controls playsinline></video>
+</div>
+
+<script>
+window.MOSAIC = {
+  base: "img/dario_tattoo/",
+  alt: "Tatuaggio realizzato da Dario Schiavone — Keyo Tattoo Studio",
+  photos: [
+    "IMG_6596.jpg","IMG_4214.jpg","IMG_9043.jpg","IMG_4352.jpg","IMG_2878.jpg",
+    "Opera_senza_titolo.jpg","IMG_4235.jpg","IMG_2624.jpg","IMG_6219.jpg",
+    "IMG_9024.jpg","IMG_3908.jpg","IMG_6561.jpg","IMG_9593.jpg","IMG_4909.jpg",
+    "IMG_2073.jpg","IMG_9021.jpg","IMG_6220.jpg","IMG_9591.jpg","IMG_2141.jpg"
+  ],
+  videos: [
+    "video-tigre.mp4",
+    "IMG_6595.mp4",
+    "4281F19E-D1C0-4CF4-A4E0-B80643BB4550.mp4",
+    "video-progettazione.mp4",
+    "C0007.mp4",
+    "IMG_6163.mp4",
+    "stabi_dario.mp4",
+    "IMG_2937.mp4",
+    "Video.mp4",
+    "IMG_4937.mp4"
+  ]
+};
+</script>
+<script src="js/mosaic.js"></script>
 
 <footer class="footer">
   <div class="footer-top">
