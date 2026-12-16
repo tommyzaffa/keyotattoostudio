@@ -134,34 +134,47 @@
     /* ===== ACADEMY ===== */
     "nav.academy":   { it: "Academy", en: "Academy", de: "Academy", fr: "Academy" },
     "ac.back":       { it: "← Torna al sito", en: "← Back to site", de: "← Zurück zur Seite", fr: "← Retour au site" },
-    "ac.hero.tag":   { it: "la scuola di keyo tattoo studio", en: "the keyo tattoo studio school", de: "die schule des keyo tattoo studio", fr: "l'école du keyo tattoo studio" },
-    "ac.hero.sub":   { it: "diventa tatuatore professionista in 8 mesi", en: "become a professional tattooist in 8 months", de: "werde in 8 monaten professioneller tätowierer", fr: "deviens tatoueur professionnel en 8 mois" },
+
+    /* Hero */
+    "ac.hero.sub":   { it: "Diventa tatuatore professionista in 8 mesi", en: "Become a professional tattoo artist in 8 months", de: "Werde in 8 Monaten professioneller Tätowierer", fr: "Deviens tatoueur professionnel en 8 mois" },
+    "ac.hero.lead":  { it: "Corso per tatuatori a Locarno, in Ticino: 416 ore dalle basi del disegno al tuo primo tatuaggio reale su pelle, seguito da artisti in attività. Materiale a carico dello studio e kit per iniziare a tatuare in regalo.", en: "A tattoo course in Locarno, Ticino: 416 hours from the basics of drawing to your first real tattoo on skin, guided by working artists. All materials provided by the studio, plus a starter kit to begin tattooing as a gift.", de: "Tätowierkurs in Locarno, im Tessin: 416 Stunden von den Grundlagen des Zeichnens bis zu deinem ersten echten Tattoo auf Haut, begleitet von aktiven Künstlern. Das Material stellt das Studio, das Starter-Kit zum Tätowieren gibt es geschenkt.", fr: "Formation de tatoueur à Locarno, au Tessin : 416 heures, des bases du dessin à ton premier vrai tatouage sur peau, accompagné par des artistes en activité. Matériel fourni par le studio et kit pour commencer à tatouer offert." },
+    "ac.hero.start": { it: "Inizio 2027", en: "Starts 2027", de: "Start 2027", fr: "Début 2027" },
+    "ac.hero.spots": { it: "Solo 10 posti", en: "Only 10 spots", de: "Nur 10 Plätze", fr: "Seulement 10 places" },
     "ac.hero.cta1":  { it: "Iscriviti al corso", en: "Enroll now", de: "Jetzt anmelden", fr: "S'inscrire au cours" },
     "ac.hero.cta2":  { it: "Scopri il programma", en: "See the program", de: "Programm ansehen", fr: "Voir le programme" },
-    "ac.float.program": { it: "Programma", en: "Program", de: "Programm", fr: "Programme" },
-    "ac.float.apply": { it: "Candidati", en: "Apply", de: "Bewerben", fr: "Postuler" },
-    "ac.quick.num":   { it: "Orientamento", en: "Orientation", de: "Orientierung", fr: "Orientation" },
-    "ac.quick.title": { it: "Capisci il percorso giusto per te", en: "Find the right path for you", de: "Finde den passenden Weg für dich", fr: "Trouve le parcours fait pour toi" },
-    "ac.quick.text":  { it: "Dai un'occhiata ai mesi chiave, poi richiedi un colloquio per valutare livello, obiettivi e disponibilità.", en: "Look through the key months, then request an interview to review your level, goals and availability.", de: "Sieh dir die wichtigsten Monate an und vereinbare dann ein Gespräch, um Level, Ziele und Verfügbarkeit zu klären.", fr: "Parcours les mois clés, puis demande un entretien pour évaluer ton niveau, tes objectifs et tes disponibilités." },
-    "ac.quick.apply": { it: "Richiedi un colloquio", en: "Request an interview", de: "Gespräch anfragen", fr: "Demander un entretien" },
-    "ac.mid.num":    { it: "Hai già basi?", en: "Already have basics?", de: "Schon Grundlagen?", fr: "Tu as déjà les bases ?" },
-    "ac.mid.title":  { it: "Portaci disegni e obiettivi", en: "Bring your drawings and goals", de: "Bring Zeichnungen und Ziele mit", fr: "Apporte dessins et objectifs" },
-    "ac.mid.text":   { it: "Durante il colloquio capiamo da dove partire e come rendere il percorso concreto per il tuo livello.", en: "During the interview we understand where to start and how to make the path concrete for your level.", de: "Im Gespräch klären wir, wo du startest und wie der Weg zu deinem Level passt.", fr: "Pendant l'entretien, nous voyons d'où partir et comment adapter le parcours à ton niveau." },
-    "ac.mid.cta":    { it: "Parla con noi", en: "Talk to us", de: "Sprich mit uns", fr: "Parle-nous" },
 
+    /* Course */
     "ac.intro.num":  { it: "Il corso", en: "The course", de: "Der Kurs", fr: "Le cours" },
-    "ac.intro.title":{ it: "Da zero a professionista", en: "From zero to professional", de: "Vom Anfänger zum Profi", fr: "De zéro à professionnel" },
-    "ac.intro.lead": { it: "Un percorso completo di 8 mesi che ti accompagna dalle fondamenta teoriche fino al tuo primo tatuaggio su pelle reale, con un portfolio professionale e gli strumenti per avviare la tua carriera.", en: "A complete 8-month path that takes you from the theoretical foundations to your first tattoo on real skin, with a professional portfolio and the tools to launch your career.", de: "Ein kompletter 8-monatiger Weg, der dich von den theoretischen Grundlagen bis zu deinem ersten Tattoo auf echter Haut führt – mit einem professionellen Portfolio und den Werkzeugen für deinen Karrierestart.", fr: "Un parcours complet de 8 mois qui te mène des fondations théoriques à ton premier tatouage sur peau réelle, avec un portfolio professionnel et les outils pour lancer ta carrière." },
-
+    "ac.intro.title":{ it: "Da zero a<br>professionista", en: "From zero to<br>professional", de: "Vom Anfänger<br>zum Profi", fr: "De zéro à<br>professionnel" },
+    "ac.intro.lead": { it: "Un percorso di 8 mesi, a partire da inizio 2027, che ti porta dalle fondamenta teoriche al tuo primo tatuaggio reale, con un portfolio professionale e gli strumenti per avviare la tua carriera.", en: "An 8-month path, starting in early 2027, that takes you from the theoretical foundations to your first real tattoo, with a professional portfolio and the tools to launch your career.", de: "Ein 8-monatiger Weg ab Anfang 2027, der dich von den theoretischen Grundlagen bis zu deinem ersten echten Tattoo führt – mit einem professionellen Portfolio und den Werkzeugen für deinen Karrierestart.", fr: "Un parcours de 8 mois, à partir de début 2027, qui te mène des fondations théoriques à ton premier vrai tatouage, avec un portfolio professionnel et les outils pour lancer ta carrière." },
     "ac.stat.months":   { it: "Mesi di percorso", en: "Months of training", de: "Monate Ausbildung", fr: "Mois de formation" },
-    "ac.stat.hours":    { it: "Ore tra teoria e pratica", en: "Hours of theory and practice", de: "Stunden Theorie und Praxis", fr: "Heures de théorie et pratique" },
-    "ac.stat.real":     { it: "Tatuaggi reali supervisionati", en: "Supervised real tattoos", de: "Echte Tattoos unter Aufsicht", fr: "Tatouages réels supervisés" },
-    "ac.stat.portfolio":{ it: "Portfolio professionale", en: "Professional portfolio", de: "Professionelles Portfolio", fr: "Portfolio professionnel" },
+    "ac.stat.hours":    { it: "Ore totali di formazione", en: "Total hours of training", de: "Ausbildungsstunden insgesamt", fr: "Heures de formation au total" },
+    "ac.stat.real":     { it: "Tatuaggio reale garantito", en: "Real tattoo guaranteed", de: "Echtes Tattoo garantiert", fr: "Vrai tatouage garanti" },
+    "ac.stat.spots":    { it: "Posti, si parte al completo", en: "Spots, we start when full", de: "Plätze, Start bei voller Gruppe", fr: "Places, on démarre au complet" },
+    "ac.hours.lessons.label": { it: "Lezioni in studio", en: "Lessons in the studio", de: "Unterricht im Studio", fr: "Cours au studio" },
+    "ac.hours.lessons.text":  { it: "Ogni settimana la domenica (6 ore) e una sera da 4 ore.", en: "Every week on Sunday (6 hours) and one 4-hour evening.", de: "Jede Woche am Sonntag (6 Stunden) und an einem Abend mit 4 Stunden.", fr: "Chaque semaine le dimanche (6 heures) et un soir de 4 heures." },
+    "ac.hours.sat.label":     { it: "Sabati in studio", en: "Saturdays in the studio", de: "Samstage im Studio", fr: "Samedis au studio" },
+    "ac.hours.sat.text":      { it: "Un sabato al mese accanto ai nostri artisti mentre lavorano con i clienti.", en: "One Saturday a month alongside our artists while they work with clients.", de: "Ein Samstag im Monat an der Seite unserer Künstler, während sie mit Kunden arbeiten.", fr: "Un samedi par mois aux côtés de nos artistes pendant qu'ils travaillent avec les clients." },
+    "ac.hours.home.label":    { it: "Pratica a casa", en: "Practice at home", de: "Üben zu Hause", fr: "Pratique à la maison" },
+    "ac.hours.home.text":     { it: "Disegni ed esercizi assegnati ogni settimana e corretti a lezione.", en: "Drawings and exercises assigned every week and reviewed in class.", de: "Zeichnungen und Übungen jede Woche, im Unterricht korrigiert.", fr: "Dessins et exercices donnés chaque semaine et corrigés en cours." },
 
+    /* Included */
+    "ac.inc.num":        { it: "Cosa è incluso", en: "What's included", de: "Was inbegriffen ist", fr: "Ce qui est inclus" },
+    "ac.inc.title":      { it: "Nessun costo extra", en: "No extra costs", de: "Keine Zusatzkosten", fr: "Aucun coût supplémentaire" },
+    "ac.inc.gift.label": { it: "In regalo", en: "Our gift", de: "Geschenkt", fr: "Offert" },
+    "ac.inc.gift.title": { it: "Il kit per iniziare a tatuare", en: "The kit to start tattooing", de: "Das Kit zum Tätowieren", fr: "Le kit pour commencer à tatouer" },
+    "ac.inc.gift.text":  { it: "A fine percorso ti porti a casa il kit per iniziare a lavorare da subito.", en: "At the end of the course you take home the kit to start working right away.", de: "Am Ende des Kurses nimmst du das Kit mit nach Hause, um sofort loszulegen.", fr: "À la fin du parcours, tu repars avec le kit pour commencer à travailler tout de suite." },
+    "ac.inc.mat.label":  { it: "A carico dello studio", en: "Covered by the studio", de: "Vom Studio übernommen", fr: "À la charge du studio" },
+    "ac.inc.mat.title":  { it: "Tutto il materiale del corso", en: "All course materials", de: "Das gesamte Kursmaterial", fr: "Tout le matériel du cours" },
+    "ac.inc.mat.text":   { it: "Pelli sintetiche, inchiostri, aghi, stencil, materiale monouso e postazioni: per tutti gli 8 mesi non devi comprare nulla.", en: "Synthetic skins, inks, needles, stencils, single-use materials and workstations: for all 8 months you don't need to buy anything.", de: "Kunsthaut, Tinten, Nadeln, Stencils, Einwegmaterial und Arbeitsplätze: während der ganzen 8 Monate musst du nichts kaufen.", fr: "Peaux synthétiques, encres, aiguilles, stencils, matériel à usage unique et postes de travail : pendant les 8 mois, tu n'as rien à acheter." },
+    "ac.inc.list":       { it: "<li>1 tatuaggio reale su modello, sotto supervisione</li><li>8 sabati in studio accanto agli artisti</li><li>Esame finale e attestato Keyo Academy</li><li>Portfolio professionale pronto da presentare</li><li>Disegno digitale con Procreate su iPad</li>", en: "<li>1 real tattoo on a model, under supervision</li><li>8 Saturdays in the studio alongside the artists</li><li>Final exam and Keyo Academy certificate</li><li>Professional portfolio ready to present</li><li>Digital drawing with Procreate on iPad</li>", de: "<li>1 echtes Tattoo an einem Modell, unter Aufsicht</li><li>8 Samstage im Studio an der Seite der Künstler</li><li>Abschlussprüfung und Keyo-Academy-Zertifikat</li><li>Professionelles Portfolio, bereit zum Präsentieren</li><li>Digitales Zeichnen mit Procreate auf dem iPad</li>", fr: "<li>1 vrai tatouage sur modèle, sous supervision</li><li>8 samedis au studio aux côtés des artistes</li><li>Examen final et certificat Keyo Academy</li><li>Portfolio professionnel prêt à présenter</li><li>Dessin numérique avec Procreate sur iPad</li>" },
+
+    /* Program */
     "ac.prog.num":   { it: "Il programma", en: "The program", de: "Das Programm", fr: "Le programme" },
     "ac.prog.title": { it: "8 mesi, passo dopo passo", en: "8 months, step by step", de: "8 Monate, Schritt für Schritt", fr: "8 mois, étape par étape" },
+    "ac.prog.lead":  { it: "Ogni mese: le prime due settimane di teoria, le ultime due di pratica.", en: "Every month: the first two weeks are theory, the last two are practice.", de: "Jeden Monat: die ersten zwei Wochen Theorie, die letzten zwei Praxis.", fr: "Chaque mois : les deux premières semaines de théorie, les deux dernières de pratique." },
 
-    /* Category labels (shared) */
+    /* Program — category labels */
     "ac.cat.teoria":       { it: "Teoria", en: "Theory", de: "Theorie", fr: "Théorie" },
     "ac.cat.igiene":       { it: "Igiene", en: "Hygiene", de: "Hygiene", fr: "Hygiène" },
     "ac.cat.pratica":      { it: "Pratica", en: "Practice", de: "Praxis", fr: "Pratique" },
@@ -174,7 +187,6 @@
     "ac.cat.linework":     { it: "Linework", en: "Linework", de: "Linework", fr: "Linework" },
     "ac.cat.riempimenti":  { it: "Riempimenti", en: "Fills", de: "Füllungen", fr: "Remplissages" },
     "ac.cat.whip":         { it: "Whip Shading", en: "Whip Shading", de: "Whip Shading", fr: "Whip Shading" },
-    "ac.cat.praticaint":   { it: "Pratica intensiva", en: "Intensive practice", de: "Intensives Üben", fr: "Pratique intensive" },
     "ac.cat.workflow":     { it: "Tattoo Workflow", en: "Tattoo Workflow", de: "Tattoo Workflow", fr: "Tattoo Workflow" },
     "ac.cat.avanzate":     { it: "Tecniche avanzate", en: "Advanced techniques", de: "Fortgeschrittene Techniken", fr: "Techniques avancées" },
     "ac.cat.preparazione": { it: "Preparazione", en: "Preparation", de: "Vorbereitung", fr: "Préparation" },
@@ -185,7 +197,7 @@
     "ac.cat.esame":        { it: "Esame finale", en: "Final exam", de: "Abschlussprüfung", fr: "Examen final" },
     "ac.cat.obiettivo":    { it: "Obiettivo", en: "Goal", de: "Ziel", fr: "Objectif" },
 
-    /* Month titles + numbers */
+    /* Program — month numbers */
     "ac.m1.num": { it: "Mese 1", en: "Month 1", de: "Monat 1", fr: "Mois 1" },
     "ac.m2.num": { it: "Mese 2", en: "Month 2", de: "Monat 2", fr: "Mois 2" },
     "ac.m3.num": { it: "Mese 3", en: "Month 3", de: "Monat 3", fr: "Mois 3" },
@@ -195,6 +207,7 @@
     "ac.m7.num": { it: "Mese 7", en: "Month 7", de: "Monat 7", fr: "Mois 7" },
     "ac.m8.num": { it: "Mese 8", en: "Month 8", de: "Monat 8", fr: "Mois 8" },
 
+    /* Program — month titles */
     "ac.m1.title": { it: "Fondamenta del tatuatore", en: "Foundations of the tattooist", de: "Grundlagen des Tätowierers", fr: "Fondamentaux du tatoueur" },
     "ac.m2.title": { it: "Disegno applicato al tatuaggio", en: "Drawing applied to tattooing", de: "Zeichnen fürs Tätowieren", fr: "Dessin appliqué au tatouage" },
     "ac.m3.title": { it: "Stili e composizione", en: "Styles and composition", de: "Stile und Komposition", fr: "Styles et composition" },
@@ -236,14 +249,14 @@
     /* Month 6 */
     "ac.m6.workflow": { it: "<li>Consulenza cliente</li><li>Preparazione stencil</li><li>Esecuzione completa</li>", en: "<li>Client consultation</li><li>Stencil preparation</li><li>Full execution</li>", de: "<li>Kundenberatung</li><li>Stencil-Vorbereitung</li><li>Komplette Ausführung</li>", fr: "<li>Consultation client</li><li>Préparation du stencil</li><li>Exécution complète</li>" },
     "ac.m6.avanzate": { it: "<li>Cover-up base</li><li>Correzione errori</li><li>Gestione diverse tipologie di pelle</li>", en: "<li>Basic cover-up</li><li>Error correction</li><li>Managing different skin types</li>", de: "<li>Basis-Cover-up</li><li>Fehlerkorrektur</li><li>Umgang mit verschiedenen Hauttypen</li>", fr: "<li>Cover-up de base</li><li>Correction des erreurs</li><li>Gestion des différents types de peau</li>" },
-    "ac.m6.pratica":  { it: "<li>Simulazioni reali</li><li>Sessioni complete</li>", en: "<li>Realistic simulations</li><li>Full sessions</li>", de: "<li>Realitätsnahe Simulationen</li><li>Komplette Sitzungen</li>", fr: "<li>Simulations réelles</li><li>Sessions complètes</li>" },
-    "ac.m6.goal":     { it: "Realizzare tatuaggi completi in autonomia su sintetica", en: "Produce complete tattoos independently on synthetic skin", de: "Komplette Tattoos eigenständig auf Kunsthaut umsetzen", fr: "Réaliser des tatouages complets en autonomie sur peau synthétique" },
+    "ac.m6.pratica":  { it: "<li>Simulazioni reali</li><li>Sessioni complete</li><li>Preparazione al tatuaggio reale</li>", en: "<li>Realistic simulations</li><li>Full sessions</li><li>Preparing for the real tattoo</li>", de: "<li>Realitätsnahe Simulationen</li><li>Komplette Sitzungen</li><li>Vorbereitung auf das echte Tattoo</li>", fr: "<li>Simulations réelles</li><li>Sessions complètes</li><li>Préparation au vrai tatouage</li>" },
+    "ac.m6.goal":     { it: "Realizzare tatuaggi completi in autonomia", en: "Produce complete tattoos independently", de: "Komplette Tattoos eigenständig umsetzen", fr: "Réaliser des tatouages complets en autonomie" },
 
     /* Month 7 */
     "ac.m7.preparazione": { it: "<li>Consenso informato</li><li>Gestione cliente</li><li>Aftercare</li>", en: "<li>Informed consent</li><li>Client management</li><li>Aftercare</li>", de: "<li>Einverständniserklärung</li><li>Kundenbetreuung</li><li>Nachsorge</li>", fr: "<li>Consentement éclairé</li><li>Gestion du client</li><li>Aftercare</li>" },
-    "ac.m7.pratica":      { it: "<li>Piccoli tatuaggi reali</li><li>Supervisione costante</li><li>Debriefing dopo ogni lavoro</li>", en: "<li>Small real tattoos</li><li>Constant supervision</li><li>Debrief after each session</li>", de: "<li>Kleine echte Tattoos</li><li>Ständige Aufsicht</li><li>Debriefing nach jeder Arbeit</li>", fr: "<li>Petits tatouages réels</li><li>Supervision constante</li><li>Débriefing après chaque travail</li>" },
+    "ac.m7.pratica":      { it: "<li>Tatuaggio reale su modello</li><li>Supervisione costante</li><li>Debriefing finale</li>", en: "<li>Real tattoo on a model</li><li>Constant supervision</li><li>Final debrief</li>", de: "<li>Echtes Tattoo an einem Modell</li><li>Ständige Aufsicht</li><li>Abschliessendes Debriefing</li>", fr: "<li>Vrai tatouage sur modèle</li><li>Supervision constante</li><li>Débriefing final</li>" },
     "ac.m7.valutazione":  { it: "<li>Tecnica</li><li>Igiene</li><li>Comportamento professionale</li>", en: "<li>Technique</li><li>Hygiene</li><li>Professional conduct</li>", de: "<li>Technik</li><li>Hygiene</li><li>Professionelles Verhalten</li>", fr: "<li>Technique</li><li>Hygiène</li><li>Comportement professionnel</li>" },
-    "ac.m7.goal":         { it: "3-5 tatuaggi reali eseguiti", en: "3–5 real tattoos completed", de: "3–5 echte Tattoos ausgeführt", fr: "3 à 5 tatouages réels réalisés" },
+    "ac.m7.goal":         { it: "Primo tatuaggio su persona eseguito", en: "First tattoo on a person completed", de: "Erstes Tattoo an einer Person ausgeführt", fr: "Premier tatouage sur une personne réalisé" },
 
     /* Month 8 */
     "ac.m8.marketing": { it: "<li>Instagram e TikTok</li><li>Creazione contenuti</li><li>Fotografia del tatuaggio</li>", en: "<li>Instagram and TikTok</li><li>Content creation</li><li>Tattoo photography</li>", de: "<li>Instagram und TikTok</li><li>Content-Erstellung</li><li>Tattoo-Fotografie</li>", fr: "<li>Instagram et TikTok</li><li>Création de contenu</li><li>Photographie du tatouage</li>" },
@@ -251,32 +264,63 @@
     "ac.m8.portfolio": { it: "<li>Selezione lavori</li><li>Presentazione professionale</li>", en: "<li>Work selection</li><li>Professional presentation</li>", de: "<li>Auswahl der Arbeiten</li><li>Professionelle Präsentation</li>", fr: "<li>Sélection des travaux</li><li>Présentation professionnelle</li>" },
     "ac.m8.esame":     { it: "<li>Test teorico</li><li>Tattoo finale</li><li>Revisione portfolio</li><li>Colloquio individuale</li>", en: "<li>Theory test</li><li>Final tattoo</li><li>Portfolio review</li><li>Individual interview</li>", de: "<li>Theorietest</li><li>Abschluss-Tattoo</li><li>Portfolio-Review</li><li>Einzelgespräch</li>", fr: "<li>Test théorique</li><li>Tatouage final</li><li>Revue du portfolio</li><li>Entretien individuel</li>" },
 
-    /* Format */
-    "ac.format.num":          { it: "Organizzazione", en: "Schedule", de: "Organisation", fr: "Organisation" },
-    "ac.format.title":        { it: "Format settimanale consigliato", en: "Recommended weekly format", de: "Empfohlenes Wochenformat", fr: "Format hebdomadaire conseillé" },
-    "ac.format.lessons.label":{ it: "Lezioni", en: "Lessons", de: "Lektionen", fr: "Cours" },
-    "ac.format.lessons.val":  { it: "4 al mese · 6—8 ore", en: "4 per month · 6—8 hours", de: "4 pro Monat · 6—8 Std.", fr: "4 par mois · 6—8 h" },
-    "ac.format.hours.label":  { it: "Monte ore", en: "Total hours", de: "Gesamtstunden", fr: "Volume horaire" },
-    "ac.format.hours.val":    { it: "Circa 400 ore tra teoria e pratica", en: "About 400 hours of theory and practice", de: "Rund 400 Stunden Theorie und Praxis", fr: "Environ 400 heures entre théorie et pratique" },
-    "ac.format.note":         { it: "La frequenza delle lezioni viene definita all'inizio del percorso e adattata al gruppo.", en: "The lesson schedule is defined at the start of the course and adapted to the group.", de: "Der Unterrichtsrhythmus wird zu Beginn des Kurses festgelegt und an die Gruppe angepasst.", fr: "La fréquence des cours est définie au début du parcours et adaptée au groupe." },
+    /* Week */
+    "ac.week.num":        { it: "Organizzazione", en: "Schedule", de: "Organisation", fr: "Organisation" },
+    "ac.week.title":      { it: "La tua settimana", en: "Your week", de: "Deine Woche", fr: "Ta semaine" },
+    "ac.week.day.label":  { it: "Giornata", en: "Full day", de: "Ganzer Tag", fr: "Journée" },
+    "ac.week.day.val":    { it: "6 ore", en: "6 hours", de: "6 Stunden", fr: "6 heures" },
+    "ac.week.day.text":   { it: "Ogni domenica, 10:00–17:00. Mattina teoria e dimostrazioni, pomeriggio pratica.", en: "Every Sunday, 10:00–17:00. Theory and demonstrations in the morning, practice in the afternoon.", de: "Jeden Sonntag, 10:00–17:00. Vormittags Theorie und Demonstrationen, nachmittags Praxis.", fr: "Chaque dimanche, 10h00–17h00. Le matin théorie et démonstrations, l'après-midi pratique." },
+    "ac.week.eve.label":  { it: "Sera", en: "Evening", de: "Abend", fr: "Soir" },
+    "ac.week.eve.val":    { it: "4 ore", en: "4 hours", de: "4 Stunden", fr: "4 heures" },
+    "ac.week.eve.text":   { it: "Una sera a settimana, 17:30–21:30, comunicata con un mese di anticipo.", en: "One evening a week, 17:30–21:30, announced a month in advance.", de: "Ein Abend pro Woche, 17:30–21:30, einen Monat im Voraus mitgeteilt.", fr: "Un soir par semaine, 17h30–21h30, communiqué un mois à l'avance." },
+    "ac.week.sat.label":  { it: "Sabato in studio", en: "Saturday in the studio", de: "Samstag im Studio", fr: "Samedi au studio" },
+    "ac.week.sat.val":    { it: "1 al mese", en: "1 a month", de: "1 pro Monat", fr: "1 par mois" },
+    "ac.week.sat.text":   { it: "10:00–18:00 accanto ai nostri artisti: sedute dal vivo, rapporto con il cliente, domande. Se preferisci, si può valutare un altro giorno.", en: "10:00–18:00 alongside our artists: live sessions, working with clients, questions. If you prefer, another day can be arranged.", de: "10:00–18:00 an der Seite unserer Künstler: Live-Sitzungen, Umgang mit Kunden, Fragen. Auf Wunsch ist auch ein anderer Tag möglich.", fr: "10h00–18h00 aux côtés de nos artistes : séances en direct, relation client, questions. Si tu préfères, un autre jour peut être envisagé." },
+    "ac.week.home.label": { it: "A casa", en: "At home", de: "Zu Hause", fr: "À la maison" },
+    "ac.week.home.val":   { it: "~1 ora", en: "~1 hour", de: "~1 Stunde", fr: "~1 heure" },
+    "ac.week.home.text":  { it: "A settimana: disegni ed esercizi assegnati, corretti alla lezione successiva.", en: "Per week: assigned drawings and exercises, reviewed at the next lesson.", de: "Pro Woche: Zeichnungen und Übungen, in der nächsten Lektion korrigiert.", fr: "Par semaine : dessins et exercices donnés, corrigés au cours suivant." },
+    "ac.week.note":       { it: "8 mesi, a partire da inizio 2027", en: "8 months, starting in early 2027", de: "8 Monate, ab Anfang 2027", fr: "8 mois, à partir de début 2027" },
+
+    /* Cost */
+    "ac.cost.num":   { it: "Investimento", en: "Investment", de: "Investition", fr: "Investissement" },
+    "ac.cost.title": { it: "Costi e pagamento", en: "Cost and payment", de: "Kosten und Zahlung", fr: "Coût et paiement" },
+    "ac.cost.text":  { it: "Il prezzo e le modalità di pagamento, anche a rate senza interessi, te li presentiamo al colloquio conoscitivo. Materiale e kit sono sempre inclusi: nessun costo extra.", en: "We'll go through the price and payment options, including interest-free instalments, at the introductory interview. Materials and kit are always included: no extra costs.", de: "Preis und Zahlungsmöglichkeiten, auch zinslose Ratenzahlung, stellen wir dir im Kennenlerngespräch vor. Material und Kit sind immer inbegriffen: keine Zusatzkosten.", fr: "Le prix et les modalités de paiement, y compris en plusieurs fois sans intérêts, nous te les présentons lors de l'entretien. Matériel et kit sont toujours inclus : aucun coût supplémentaire." },
+    "ac.cost.wa":    { it: "Scrivici su WhatsApp", en: "Message us on WhatsApp", de: "Schreib uns auf WhatsApp", fr: "Écris-nous sur WhatsApp" },
+    "ac.cost.meet":  { it: "Richiedi un colloquio", en: "Request an interview", de: "Gespräch anfragen", fr: "Demander un entretien" },
 
     /* Result */
     "ac.result.num":   { it: "Il risultato", en: "The result", de: "Das Ergebnis", fr: "Le résultat" },
     "ac.result.title": { it: "Al termine sarai in grado di", en: "By the end you'll be able to", de: "Am Ende kannst du", fr: "À la fin tu sauras" },
-    "ac.result.list":  { it: "<li>Progettare un tatuaggio professionale</li><li>Gestire correttamente una postazione di lavoro</li><li>Eseguire linework, riempimenti e whip shading</li><li>Lavorare su pelle reale in sicurezza</li><li>Costruire un portfolio professionale</li><li>Iniziare una collaborazione con uno studio o avviare la propria attività</li>", en: "<li>Design a professional tattoo</li><li>Properly manage a workstation</li><li>Perform linework, fills and whip shading</li><li>Work safely on real skin</li><li>Build a professional portfolio</li><li>Start a collaboration with a studio or launch your own business</li>", de: "<li>Ein professionelles Tattoo entwerfen</li><li>Einen Arbeitsplatz korrekt führen</li><li>Linework, Füllungen und Whip Shading ausführen</li><li>Sicher auf echter Haut arbeiten</li><li>Ein professionelles Portfolio aufbauen</li><li>Eine Zusammenarbeit mit einem Studio beginnen oder dein eigenes Business starten</li>", fr: "<li>Concevoir un tatouage professionnel</li><li>Gérer correctement un poste de travail</li><li>Réaliser linework, remplissages et whip shading</li><li>Travailler sur peau réelle en toute sécurité</li><li>Construire un portfolio professionnel</li><li>Démarrer une collaboration avec un studio ou lancer ta propre activité</li>" },
+    "ac.result.list":  { it: "<li>Progettare un tatuaggio professionale</li><li>Gestire correttamente una postazione di lavoro</li><li>Eseguire linework, riempimenti e whip shading</li><li>Lavorare su pelle reale in sicurezza, con il tuo primo tatuaggio all'attivo</li><li>Presentare un portfolio professionale</li><li>Iniziare a lavorare in uno studio o in proprio, con il tuo kit</li>", en: "<li>Design a professional tattoo</li><li>Properly manage a workstation</li><li>Perform linework, fills and whip shading</li><li>Work safely on real skin, with your first tattoo already done</li><li>Present a professional portfolio</li><li>Start working in a studio or on your own, with your kit</li>", de: "<li>Ein professionelles Tattoo entwerfen</li><li>Einen Arbeitsplatz korrekt führen</li><li>Linework, Füllungen und Whip Shading ausführen</li><li>Sicher auf echter Haut arbeiten, mit deinem ersten Tattoo bereits gemacht</li><li>Ein professionelles Portfolio präsentieren</li><li>In einem Studio oder selbstständig arbeiten, mit deinem eigenen Kit</li>", fr: "<li>Concevoir un tatouage professionnel</li><li>Gérer correctement un poste de travail</li><li>Réaliser linework, remplissages et whip shading</li><li>Travailler sur peau réelle en toute sécurité, avec ton premier tatouage à ton actif</li><li>Présenter un portfolio professionnel</li><li>Commencer à travailler dans un studio ou à ton compte, avec ton kit</li>" },
+
+    /* FAQ */
+    "ac.faq.num":   { it: "Domande frequenti", en: "FAQ", de: "Häufige Fragen", fr: "Questions fréquentes" },
+    "ac.faq.title": { it: "Prima di iscriverti", en: "Before you enroll", de: "Bevor du dich anmeldest", fr: "Avant de t'inscrire" },
+    "ac.faq.q1": { it: "Serve saper già disegnare?", en: "Do I need to know how to draw?", de: "Muss ich schon zeichnen können?", fr: "Faut-il déjà savoir dessiner ?" },
+    "ac.faq.a1": { it: "No. Il corso parte dalle basi del disegno e accoglie anche chi non ha esperienza. Al colloquio conoscitivo valutiamo il tuo livello e i tuoi obiettivi.", en: "No. The course starts from the basics of drawing and welcomes complete beginners too. At the introductory interview we look at your level and your goals.", de: "Nein. Der Kurs beginnt bei den Grundlagen des Zeichnens und ist auch für Anfänger ohne Erfahrung. Im Kennenlerngespräch schauen wir uns dein Niveau und deine Ziele an.", fr: "Non. Le cours part des bases du dessin et accueille aussi ceux qui n'ont aucune expérience. Lors de l'entretien, nous évaluons ton niveau et tes objectifs." },
+    "ac.faq.q2": { it: "Quanto tempo devo dedicare?", en: "How much time do I need?", de: "Wie viel Zeit muss ich investieren?", fr: "Combien de temps dois-je y consacrer ?" },
+    "ac.faq.a2": { it: "La domenica (6 ore) e una sera da 4 ore a settimana, un sabato al mese in studio e circa un'ora a settimana a casa. È pensato per chi lavora.", en: "Sunday (6 hours) and one 4-hour evening a week, one Saturday a month in the studio and about an hour a week at home. It's designed for people who work.", de: "Sonntags (6 Stunden) und einen Abend mit 4 Stunden pro Woche, einen Samstag im Monat im Studio und etwa eine Stunde pro Woche zu Hause. Der Kurs ist für Berufstätige gedacht.", fr: "Le dimanche (6 heures) et un soir de 4 heures par semaine, un samedi par mois au studio et environ une heure par semaine à la maison. C'est pensé pour ceux qui travaillent." },
+    "ac.faq.q3": { it: "Quanto costa il corso?", en: "How much does the course cost?", de: "Was kostet der Kurs?", fr: "Combien coûte le cours ?" },
+    "ac.faq.a3": { it: "Costi e modalità di pagamento te li presentiamo durante il colloquio conoscitivo. Materiale e kit sono inclusi, e puoi pagare anche a rate senza interessi. Scrivici su WhatsApp o lascia i tuoi dati qui sotto.", en: "We'll present the cost and payment options during the introductory interview. Materials and kit are included, and you can also pay in interest-free instalments. Message us on WhatsApp or leave your details below.", de: "Kosten und Zahlungsmöglichkeiten stellen wir dir im Kennenlerngespräch vor. Material und Kit sind inbegriffen, und du kannst auch zinslos in Raten zahlen. Schreib uns auf WhatsApp oder hinterlasse unten deine Daten.", fr: "Nous te présentons le coût et les modalités de paiement lors de l'entretien. Matériel et kit sont inclus, et tu peux aussi payer en plusieurs fois sans intérêts. Écris-nous sur WhatsApp ou laisse tes coordonnées ci-dessous." },
+    "ac.faq.q4": { it: "Devo comprare materiale?", en: "Do I have to buy materials?", de: "Muss ich Material kaufen?", fr: "Dois-je acheter du matériel ?" },
+    "ac.faq.a4": { it: "No. Tutto il materiale del corso è a carico dello studio, e alla fine ti regaliamo il kit per iniziare a tatuare.", en: "No. All course materials are covered by the studio, and at the end we give you the kit to start tattooing.", de: "Nein. Das gesamte Kursmaterial übernimmt das Studio, und am Ende schenken wir dir das Kit zum Tätowieren.", fr: "Non. Tout le matériel du cours est à la charge du studio, et à la fin nous t'offrons le kit pour commencer à tatouer." },
+    "ac.faq.q5": { it: "Si tatua su pelle reale?", en: "Do we tattoo on real skin?", de: "Wird auf echter Haut tätowiert?", fr: "Tatoue-t-on sur de la vraie peau ?" },
+    "ac.faq.a5": { it: "Sì: nella seconda parte del corso esegui 1 tatuaggio reale garantito su un modello, sempre sotto la supervisione dei nostri artisti.", en: "Yes: in the second part of the course you do 1 guaranteed real tattoo on a model, always under the supervision of our artists.", de: "Ja: Im zweiten Teil des Kurses machst du 1 garantiertes echtes Tattoo an einem Modell, immer unter Aufsicht unserer Künstler.", fr: "Oui : dans la deuxième partie du cours, tu réalises 1 vrai tatouage garanti sur un modèle, toujours sous la supervision de nos artistes." },
+    "ac.faq.q6": { it: "Cosa ottengo alla fine?", en: "What do I get at the end?", de: "Was bekomme ich am Ende?", fr: "Qu'est-ce que j'obtiens à la fin ?" },
+    "ac.faq.a6": { it: "Un portfolio professionale, l'attestato Keyo Academy dopo l'esame finale e il tuo kit per iniziare.", en: "A professional portfolio, the Keyo Academy certificate after the final exam and your starter kit.", de: "Ein professionelles Portfolio, das Keyo-Academy-Zertifikat nach der Abschlussprüfung und dein Starter-Kit.", fr: "Un portfolio professionnel, le certificat Keyo Academy après l'examen final et ton kit pour commencer." },
 
     /* Enrollment */
-    "ac.enroll.num":   { it: "Iscrizione", en: "Enrollment", de: "Anmeldung", fr: "Inscription" },
-    "ac.enroll.title": { it: "Iscriviti all'Academy", en: "Enroll in the Academy", de: "Melde dich zur Academy an", fr: "Inscris-toi à l'Academy" },
-    "ac.enroll.lead":  { it: "Posti limitati. Lascia i tuoi dati e ti ricontatteremo per un colloquio conoscitivo.", en: "Limited spots. Leave your details and we'll contact you for an introductory interview.", de: "Begrenzte Plätze. Hinterlasse deine Daten und wir melden uns für ein Kennenlerngespräch.", fr: "Places limitées. Laisse tes coordonnées et nous te recontacterons pour un entretien." },
-    "ac.form.lastname":   { it: "Cognome", en: "Surname", de: "Nachname", fr: "Nom" },
+    "ac.enroll.num":    { it: "Iscrizione", en: "Enrollment", de: "Anmeldung", fr: "Inscription" },
+    "ac.enroll.title":  { it: "Iscriviti all'Academy", en: "Enroll in the Academy", de: "Melde dich zur Academy an", fr: "Inscris-toi à l'Academy" },
+    "ac.enroll.lead":   { it: "Solo 10 posti per l'edizione 2027. Lascia i tuoi dati e ti ricontattiamo per un colloquio conoscitivo.", en: "Only 10 spots for the 2027 edition. Leave your details and we'll get back to you for an introductory interview.", de: "Nur 10 Plätze für die Ausgabe 2027. Hinterlasse deine Daten und wir melden uns für ein Kennenlerngespräch.", fr: "Seulement 10 places pour l'édition 2027. Laisse tes coordonnées et nous te recontactons pour un entretien." },
+    "ac.enroll.studio": { it: "Studio", en: "Studio", de: "Studio", fr: "Studio" },
+    "ac.form.fullname":   { it: "Nome e cognome", en: "Full name", de: "Vor- und Nachname", fr: "Prénom et nom" },
     "ac.form.phone":      { it: "Telefono", en: "Phone", de: "Telefon", fr: "Téléphone" },
     "ac.form.experience": { it: "Esperienza nel disegno / tatuaggio", en: "Drawing / tattoo experience", de: "Erfahrung im Zeichnen / Tätowieren", fr: "Expérience en dessin / tatouage" },
     "ac.form.exp.none":     { it: "Nessuna", en: "None", de: "Keine", fr: "Aucune" },
     "ac.form.exp.basic":    { it: "Base", en: "Basic", de: "Grundkenntnisse", fr: "Notions de base" },
     "ac.form.exp.inter":    { it: "Intermedia", en: "Intermediate", de: "Fortgeschritten", fr: "Intermédiaire" },
     "ac.form.exp.advanced": { it: "Avanzata", en: "Advanced", de: "Sehr fortgeschritten", fr: "Avancée" },
-    "ac.form.motivation": { it: "Raccontaci la tua motivazione", en: "Tell us your motivation", de: "Erzähl uns deine Motivation", fr: "Parle-nous de ta motivation" },
     "ac.form.submit":     { it: "Invia iscrizione", en: "Send application", de: "Anmeldung senden", fr: "Envoyer l'inscription" }
   };
   const STATUS = {
