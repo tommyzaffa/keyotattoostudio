@@ -15,7 +15,7 @@
 (function () {
   "use strict";
 
-  var META_PIXEL_ID = ""; // ← es. "123456789012345". Vuoto = tracciamento spento.
+  var META_PIXEL_ID = "1071844042602186"; // ← es. "123456789012345". Vuoto = tracciamento spento.
 
   var CONSENT_KEY = "keyo-consent-v1";
   var STANDARD = ["PageView", "ViewContent", "Lead", "Contact", "CompleteRegistration", "InitiateCheckout", "Schedule"];
