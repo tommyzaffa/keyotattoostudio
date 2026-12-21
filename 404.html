@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#0a0a0a" />
+<meta name="robots" content="noindex" />
+<title>Pagina non trovata — KEYO TATTOO STUDIO · LOCARNO CH</title>
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png" />
+<script>
+  // Qualsiasi vecchio indirizzo sotto /academy (es. /academy/qualcosa) porta alla pagina Academy,
+  // conservando UTM, fbclid e ancora.
+  (function () {
+    var p = location.pathname.toLowerCase();
+    if (p.indexOf('/academy') === 0 && p !== '/academy.html') {
+      location.replace('/academy.html' + location.search + location.hash);
+    }
+  })();
+</script>
+<!-- Percorsi assoluti: questa pagina viene servita a qualsiasi indirizzo inesistente. -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="academy page-404">
+
+<main class="nf">
+  <a href="/" class="nf-logo"><img src="/img/logo.png" alt="Keyo" /></a>
+  <p class="ac-eyebrow">Errore 404</p>
+  <h1 class="ac-h2">Pagina non trovata</h1>
+  <p class="ac-text">Questo indirizzo non esiste più o è stato spostato. Ecco dove puoi andare:</p>
+  <div class="ac-btns nf-btns">
+    <a href="/academy.html" class="ac-btn ac-btn--solid">Keyo Academy</a>
+    <a href="https://wa.me/41792490858?text=Ciao%2C%20vorrei%20informazioni%20su%20Keyo%20Tattoo%20Studio." target="_blank" rel="noopener" class="ac-btn" data-track-contact="404">WhatsApp</a>
+    <a href="/" class="ac-btn">Homepage</a>
+  </div>
+  <p class="nf-alt">Page not found · Seite nicht gefunden · Page introuvable</p>
+</main>
+
+<script src="/js/tracking.js"></script>
+</body>
+</html>
