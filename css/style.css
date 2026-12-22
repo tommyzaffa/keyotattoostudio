@@ -497,6 +497,8 @@ main > .band:not(:first-of-type) {
 .field input:focus, .field textarea:focus, .field select:focus { outline: none; border-color: var(--text); }
 .field textarea { resize: vertical; min-height: 120px; }
 .contact-form .btn { margin-top: 12px; width: 100%; }
+.form-privacy { margin-top: 14px; font-size: 13px; line-height: 1.6; color: var(--text-dim); }
+.form-privacy a { color: var(--text); text-decoration: underline; }
 .form-status { margin-top: 16px; font-family: var(--mono); font-size: 12px; letter-spacing: .05em; min-height: 20px; opacity: 0; transition: opacity .35s var(--ease); }
 .form-status.show { opacity: 1; }
 .form-status.ok { color: #b6e0c1; }
