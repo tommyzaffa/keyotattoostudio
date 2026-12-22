@@ -28,7 +28,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="css/style.css" />
 </head>
-<body class="academy">
+<body class="academy" data-track-view="academy">
 
 <header class="nav scrolled" id="nav">
   <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -48,7 +48,7 @@
       <button type="button" data-lang="de">DE</button>
       <button type="button" data-lang="fr">FR</button>
     </div>
-    <a href="#iscrizione" class="nav-book nav-book--gold" data-i18n="ac.hero.cta1">Iscriviti al corso</a>
+    <a href="#iscrizione" class="nav-book nav-book--gold" data-i18n="ac.cta.interview" data-track-cta="nav">Richiedi il colloquio</a>
   </div>
 </header>
 
@@ -58,18 +58,22 @@
     <a href="index.html" class="back-link" data-i18n="ac.back">← Torna al sito</a>
     <h1 class="ac-h1">Keyo <br>Academy</h1>
     <p class="ac-hero-sub" data-i18n="ac.hero.sub">Diventa tatuatore professionista in 8 mesi</p>
-    <p class="ac-text" data-i18n="ac.hero.lead">Corso per tatuatori a Locarno, in Ticino: 416 ore dalle basi del disegno al tuo primo tatuaggio reale su pelle, seguito da artisti in attività. Materiale a carico dello studio e kit per iniziare a tatuare in regalo.</p>
-    <div class="ac-tags">
-      <span class="ac-tag ac-tag--solid" data-i18n="ac.hero.start">Inizio 2027</span>
-      <span class="ac-tag" data-i18n="ac.hero.spots">Solo 10 posti</span>
-    </div>
+    <ul class="ac-tags" aria-label="Keyo Academy 2027">
+      <li class="ac-tag">Locarno</li>
+      <li class="ac-tag" data-i18n="ac.hero.hours">416 ore</li>
+      <li class="ac-tag" data-i18n="ac.hero.spots10">10 posti</li>
+      <li class="ac-tag ac-tag--solid" data-i18n="ac.hero.start">Inizio 2027</li>
+    </ul>
     <div class="ac-btns">
-      <a href="#iscrizione" class="ac-btn ac-btn--solid" data-i18n="ac.hero.cta1">Iscriviti al corso</a>
-      <a href="#programma" class="ac-btn" data-i18n="ac.hero.cta2">Scopri il programma</a>
+      <a href="#iscrizione" class="ac-btn ac-btn--solid" data-i18n="ac.cta.interview" data-track-cta="hero">Richiedi il colloquio</a>
+      <a href="https://wa.me/41792490858" data-wa target="_blank" rel="noopener" class="ac-btn ac-btn--wa" data-i18n="ac.cost.wa" data-track-contact="hero">Scrivici su WhatsApp</a>
     </div>
+    <p class="ac-proof" data-i18n="ac.hero.proof">Materiale e kit inclusi · Pratica supervisionata · 1 tatuaggio reale garantito al mese 7</p>
+    <p class="ac-text" data-i18n="ac.hero.lead">Corso per tatuatori a Locarno, in Ticino: 416 ore dalle basi del disegno al tuo primo tatuaggio reale su pelle, seguito da artisti in attività. Materiale a carico dello studio e kit per iniziare a tatuare in regalo.</p>
+    <a href="#programma" class="ac-link" data-i18n="ac.hero.cta2">Scopri il programma</a>
   </div>
   <div class="ac-hero-media">
-    <img src="img/academy-hero.jpg" alt="Tatuaggio sulla schiena con la Giustizia bendata, bilancia, quadrante e due scorpioni, Keyo Tattoo Studio" fetchpriority="high" />
+    <img src="img/academy-hero.jpg" width="1201" height="1800" decoding="async" alt="Tatuaggio sulla schiena con la Giustizia bendata, bilancia, quadrante e due scorpioni, Keyo Tattoo Studio" fetchpriority="high" />
   </div>
 </section>
 
@@ -261,8 +265,8 @@
       <p class="ac-text" data-i18n="ac.cost.text">Il prezzo e le modalità di pagamento, anche a rate senza interessi, te li presentiamo al colloquio conoscitivo. Materiale e kit sono sempre inclusi: nessun costo extra.</p>
     </div>
     <div class="ac-btns">
-      <a href="https://wa.me/41792490858" target="_blank" rel="noopener" class="ac-btn ac-btn--solid" data-i18n="ac.cost.wa">Scrivici su WhatsApp</a>
-      <a href="#iscrizione" class="ac-btn" data-i18n="ac.cost.meet">Richiedi un colloquio</a>
+      <a href="#iscrizione" class="ac-btn ac-btn--solid" data-i18n="ac.cost.meet" data-track-cta="costi">Richiedi un colloquio</a>
+      <a href="https://wa.me/41792490858" data-wa target="_blank" rel="noopener" class="ac-btn ac-btn--wa" data-i18n="ac.cost.wa" data-track-contact="costi">Scrivici su WhatsApp</a>
     </div>
   </div>
 </section>
@@ -301,28 +305,35 @@
   <div class="ac-wrap ac-wrap--form">
     <div class="ac-head">
       <p class="ac-eyebrow" data-i18n="ac.enroll.num">Iscrizione</p>
-      <h2 class="ac-h2" data-i18n="ac.enroll.title">Iscriviti all'Academy</h2>
-      <p class="ac-text" data-i18n="ac.enroll.lead">Solo 10 posti per l'edizione 2027. Lascia i tuoi dati e ti ricontattiamo per un colloquio conoscitivo.</p>
+      <h2 class="ac-h2" data-i18n="ac.enroll.title">Richiedi il colloquio conoscitivo</h2>
+      <p class="ac-text" data-i18n="ac.enroll.lead">Solo 10 posti per l'edizione 2027. Lascia i tuoi dati: ti ricontattiamo per un colloquio conoscitivo e capiamo insieme se il percorso fa per te. Nessun impegno.</p>
       <div class="ac-contacts">
-        <div class="ac-contact"><span class="ac-contact-label">WhatsApp</span><a href="https://wa.me/41792490858" target="_blank" rel="noopener" class="ac-contact-val">+41 79 249 08 58</a></div>
+        <div class="ac-contact"><span class="ac-contact-label">WhatsApp</span><a href="https://wa.me/41792490858" data-wa target="_blank" rel="noopener" class="ac-contact-val" data-track-contact="iscrizione">+41 79 249 08 58</a></div>
         <div class="ac-contact"><span class="ac-contact-label" data-i18n="ac.enroll.studio">Studio</span><a href="https://maps.google.com/?q=Via+Al+Castello+1,+6600+Locarno" target="_blank" rel="noopener" class="ac-contact-val">Via al Castello 1, 6600 Locarno</a></div>
       </div>
     </div>
 
-    <form class="ac-form" id="contactForm" action="https://formspree.io/f/mgojnoed" method="POST">
-      <input type="hidden" name="_subject" value="Nuova iscrizione — Keyo Academy 2027" />
+    <form class="ac-form" id="academyForm" action="https://formspree.io/f/mgojnoed" method="POST" novalidate>
+      <input type="hidden" name="_subject" value="Nuova richiesta colloquio — Keyo Academy 2027" />
       <input type="hidden" name="form" value="Keyo Academy" />
+      <!-- Origine del contatto: compilati automaticamente da js/academy.js -->
+      <input type="hidden" name="utm_source" /><input type="hidden" name="utm_medium" /><input type="hidden" name="utm_campaign" />
+      <input type="hidden" name="utm_content" /><input type="hidden" name="utm_term" /><input type="hidden" name="fbclid" />
+      <input type="hidden" name="pagina_di_atterraggio" /><input type="hidden" name="pagina_modulo" /><input type="hidden" name="referrer" />
+      <input type="hidden" name="dispositivo" /><input type="hidden" name="lingua" /><input type="hidden" name="inviato_il" /><input type="hidden" name="event_id" />
+      <!-- Antispam (campo invisibile: se compilato, Formspree scarta l'invio) -->
+      <div class="hp-field" aria-hidden="true"><label for="cf-gotcha">Lascia vuoto</label><input type="text" id="cf-gotcha" name="_gotcha" tabindex="-1" autocomplete="off" /></div>
       <div class="field">
         <label for="cf-name" data-i18n="ac.form.fullname">Nome e cognome</label>
-        <input type="text" id="cf-name" name="nome" autocomplete="name" required />
+        <input type="text" id="cf-name" name="nome" autocomplete="name" required maxlength="120" />
+      </div>
+      <div class="field">
+        <label for="cf-phone" data-i18n="ac.form.phonewa">Telefono / WhatsApp</label>
+        <input type="tel" id="cf-phone" name="telefono" autocomplete="tel" inputmode="tel" required maxlength="30" placeholder="+41 79 123 45 67" />
       </div>
       <div class="field">
         <label for="cf-email" data-i18n="form.email">Email</label>
-        <input type="email" id="cf-email" name="email" autocomplete="email" required />
-      </div>
-      <div class="field">
-        <label for="cf-phone" data-i18n="ac.form.phone">Telefono</label>
-        <input type="tel" id="cf-phone" name="telefono" autocomplete="tel" required />
+        <input type="email" id="cf-email" name="email" autocomplete="email" inputmode="email" required maxlength="160" />
       </div>
       <div class="field">
         <label for="cf-exp" data-i18n="ac.form.experience">Esperienza nel disegno / tatuaggio</label>
@@ -333,11 +344,26 @@
           <option data-i18n="ac.form.exp.advanced">Avanzata</option>
         </select>
       </div>
-      <button type="submit" class="ac-submit" id="cfSubmit" data-i18n="ac.form.submit">Invia iscrizione</button>
-      <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+      <div class="field">
+        <label for="cf-goal" data-i18n="ac.form.goal">Cosa vuoi ottenere dal percorso? (facoltativo)</label>
+        <textarea id="cf-goal" name="obiettivo" rows="3" maxlength="1000"></textarea>
+      </div>
+      <div class="field field-check">
+        <input type="checkbox" id="cf-privacy" name="privacy" value="Accettata" required />
+        <label for="cf-privacy" data-i18n="ac.form.privacy">Accetto che Keyo Tattoo Studio usi i miei dati per ricontattarmi sulla Keyo Academy, come descritto nella <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</label>
+      </div>
+      <button type="submit" class="ac-submit" id="cfSubmit" data-i18n="ac.form.submit">Richiedi il colloquio conoscitivo</button>
+      <p class="ac-form-note" data-i18n="ac.form.note">Ti ricontattiamo per capire se il percorso fa per te. Nessun impegno.</p>
+      <div class="form-status" id="academyFormStatus" role="status" aria-live="polite" tabindex="-1"></div>
     </form>
   </div>
 </section>
+
+<!-- Barra CTA fissa (solo mobile) -->
+<div class="ac-sticky-cta" id="acStickyCta" aria-hidden="true">
+  <a href="#iscrizione" class="ac-btn ac-btn--solid" data-i18n="ac.cta.interview" data-track-cta="barra-mobile" tabindex="-1">Richiedi il colloquio</a>
+  <a href="https://wa.me/41792490858" data-wa target="_blank" rel="noopener" class="ac-btn ac-btn--wa" data-track-contact="barra-mobile" tabindex="-1">WhatsApp</a>
+</div>
 
 <!-- Footer -->
 <footer class="footer">
@@ -351,6 +377,7 @@
       <a href="index.html#recensioni" data-i18n="nav.reviews">Recensioni</a>
       <a href="index.html#contatti" data-i18n="nav.contact">Contatti</a>
       <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+      <a href="#" data-cookie-prefs hidden data-i18n="footer.cookies">Preferenze cookie</a>
     </nav>
   </div>
   <div class="footer-bottom">
@@ -361,5 +388,7 @@
 </footer>
 
 <script src="js/main.js"></script>
+<script src="js/tracking.js"></script>
+<script src="js/academy.js"></script>
 </body>
 </html>
