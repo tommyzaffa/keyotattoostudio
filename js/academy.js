@@ -117,11 +117,10 @@
 
   function validate(f) {
     var bad = [];
-    var name = f.elements.nome, email = f.elements.email, phone = f.elements.telefono, exp = f.elements.esperienza, privacy = f.elements.privacy;
+    var name = f.elements.nome, email = f.elements.email, exp = f.elements.esperienza, privacy = f.elements.privacy;
     var checks = [
       [name, name.value.trim().length >= 2, "name"],
       [email, /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim()), "email"],
-      [phone, digitsOk(phone.value.trim()), "phone"],
       [exp, !!exp.value, "exp"],
       [privacy, privacy.checked, "privacy"]
     ];
