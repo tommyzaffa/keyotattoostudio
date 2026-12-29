@@ -10,56 +10,60 @@
 
   var MSG = {
     it: {
-      wa: "Ciao, ho visto la Keyo Academy e vorrei informazioni sul percorso di 8 mesi e sul colloquio conoscitivo.",
+      wa: "Ciao, ho visto la Keyo Academy e vorrei fissare un colloquio conoscitivo per avere informazioni sul percorso.",
       sending: "Invio in corso…",
       sent: "Richiesta inviata ✓",
-      ok: "<strong>Richiesta ricevuta, grazie!</strong> Ti ricontattiamo al più presto per fissare il colloquio conoscitivo. Se preferisci, scrivici subito su <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\" data-track-contact=\"form-success\">WhatsApp</a>.",
+      ok: "<strong>Grazie per averci contattato!</strong> Ti ricontatteremo il prima possibile per fissare il colloquio conoscitivo.",
       again: "Invia un'altra richiesta",
       err: "<strong>Invio non riuscito.</strong> Riprova tra qualche istante oppure scrivici su <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\" data-track-contact=\"form-error\">WhatsApp</a> o chiamaci al {phone}.",
       errFields: "Controlla i campi evidenziati.",
       name: "Inserisci nome e cognome.",
       email: "Inserisci un indirizzo email valido.",
       phone: "Inserisci un numero di telefono valido, ad es. +41 79 123 45 67.",
-      privacy: "Per inviare la richiesta devi accettare la Privacy Policy."
+      privacy: "Per inviare la richiesta devi accettare la Privacy Policy.",
+      exp: "Seleziona il tuo livello di esperienza."
     },
     en: {
-      wa: "Hi, I saw the Keyo Academy and I'd like information about the 8-month program and the introductory interview.",
+      wa: "Hi, I saw the Keyo Academy and I'd like to book an introductory interview to learn more about the program.",
       sending: "Sending…",
       sent: "Request sent ✓",
-      ok: "<strong>Request received, thank you!</strong> We'll get back to you as soon as possible to set up the introductory interview. If you prefer, message us now on <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\" data-track-contact=\"form-success\">WhatsApp</a>.",
+      ok: "<strong>Thank you for contacting us!</strong> We'll get back to you as soon as possible to book the introductory interview.",
       again: "Send another request",
       err: "<strong>Sending failed.</strong> Please try again in a moment or message us on <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\" data-track-contact=\"form-error\">WhatsApp</a> or call {phone}.",
       errFields: "Please check the highlighted fields.",
       name: "Please enter your full name.",
       email: "Please enter a valid email address.",
       phone: "Please enter a valid phone number, e.g. +41 79 123 45 67.",
-      privacy: "To send the request you need to accept the Privacy Policy."
+      privacy: "To send the request you need to accept the Privacy Policy.",
+      exp: "Please select your experience level."
     },
     de: {
-      wa: "Hallo, ich habe die Keyo Academy gesehen und hätte gerne Infos zum 8-monatigen Kurs und zum Kennenlerngespräch.",
+      wa: "Hallo, ich habe die Keyo Academy gesehen und möchte ein Kennenlerngespräch vereinbaren, um mehr über den Kurs zu erfahren.",
       sending: "Wird gesendet…",
       sent: "Anfrage gesendet ✓",
-      ok: "<strong>Anfrage erhalten, danke!</strong> Wir melden uns so bald wie möglich, um das Kennenlerngespräch zu vereinbaren. Wenn du möchtest, schreib uns gleich auf <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\" data-track-contact=\"form-success\">WhatsApp</a>.",
+      ok: "<strong>Danke für deine Nachricht!</strong> Wir melden uns so bald wie möglich, um das Kennenlerngespräch zu vereinbaren.",
       again: "Weitere Anfrage senden",
       err: "<strong>Senden fehlgeschlagen.</strong> Versuch es gleich nochmal oder schreib uns auf <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\" data-track-contact=\"form-error\">WhatsApp</a> bzw. ruf an: {phone}.",
       errFields: "Bitte prüfe die markierten Felder.",
       name: "Bitte gib deinen Vor- und Nachnamen ein.",
       email: "Bitte gib eine gültige E-Mail-Adresse ein.",
       phone: "Bitte gib eine gültige Telefonnummer ein, z. B. +41 79 123 45 67.",
-      privacy: "Um die Anfrage zu senden, musst du die Datenschutzerklärung akzeptieren."
+      privacy: "Um die Anfrage zu senden, musst du die Datenschutzerklärung akzeptieren.",
+      exp: "Bitte wähle dein Erfahrungsniveau."
     },
     fr: {
-      wa: "Bonjour, j'ai vu la Keyo Academy et j'aimerais des informations sur le parcours de 8 mois et l'entretien de présentation.",
+      wa: "Bonjour, j'ai vu la Keyo Academy et j'aimerais fixer un entretien de présentation pour en savoir plus sur le parcours.",
       sending: "Envoi en cours…",
       sent: "Demande envoyée ✓",
-      ok: "<strong>Demande reçue, merci !</strong> Nous te recontactons au plus vite pour fixer l'entretien de présentation. Si tu préfères, écris-nous tout de suite sur <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\" data-track-contact=\"form-success\">WhatsApp</a>.",
+      ok: "<strong>Merci de nous avoir contactés !</strong> Nous te recontacterons au plus vite pour fixer l'entretien de présentation.",
       again: "Envoyer une autre demande",
       err: "<strong>L'envoi a échoué.</strong> Réessaie dans un instant ou écris-nous sur <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\" data-track-contact=\"form-error\">WhatsApp</a> ou appelle le {phone}.",
       errFields: "Vérifie les champs signalés.",
       name: "Indique ton prénom et ton nom.",
       email: "Indique une adresse email valide.",
       phone: "Indique un numéro de téléphone valide, ex. +41 79 123 45 67.",
-      privacy: "Pour envoyer la demande, tu dois accepter la politique de confidentialité."
+      privacy: "Pour envoyer la demande, tu dois accepter la politique de confidentialité.",
+      exp: "Choisis ton niveau d'expérience."
     }
   };
 
@@ -113,11 +117,12 @@
 
   function validate(f) {
     var bad = [];
-    var name = f.elements.nome, email = f.elements.email, phone = f.elements.telefono, privacy = f.elements.privacy;
+    var name = f.elements.nome, email = f.elements.email, phone = f.elements.telefono, exp = f.elements.esperienza, privacy = f.elements.privacy;
     var checks = [
       [name, name.value.trim().length >= 2, "name"],
       [email, /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim()), "email"],
       [phone, digitsOk(phone.value.trim()), "phone"],
+      [exp, !!exp.value, "exp"],
       [privacy, privacy.checked, "privacy"]
     ];
     checks.forEach(function (c) {
@@ -153,7 +158,7 @@
       if (e.target.closest(".has-error")) setFieldError(e.target, "");
     });
     f.addEventListener("change", function (e) {
-      if (e.target.name === "privacy" && e.target.checked) setFieldError(e.target, "");
+      if ((e.target.name === "privacy" && e.target.checked) || (e.target.name === "esperienza" && e.target.value)) setFieldError(e.target, "");
     });
 
     function showStatus(kind, html) {
