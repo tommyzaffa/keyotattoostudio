@@ -20,7 +20,8 @@
       name: "Inserisci nome e cognome.",
       email: "Inserisci un indirizzo email valido.",
       phone: "Inserisci un numero di telefono valido, ad es. +41 79 123 45 67.",
-      privacy: "Per inviare la richiesta devi accettare la Privacy Policy."
+      privacy: "Per inviare la richiesta devi accettare la Privacy Policy.",
+      exp: "Seleziona il tuo livello di esperienza."
     },
     en: {
       wa: "Hi, I saw the Keyo Academy and I'd like information about the 8-month program and the introductory interview.",
@@ -33,7 +34,8 @@
       name: "Please enter your full name.",
       email: "Please enter a valid email address.",
       phone: "Please enter a valid phone number, e.g. +41 79 123 45 67.",
-      privacy: "To send the request you need to accept the Privacy Policy."
+      privacy: "To send the request you need to accept the Privacy Policy.",
+      exp: "Please select your experience level."
     },
     de: {
       wa: "Hallo, ich habe die Keyo Academy gesehen und hätte gerne Infos zum 8-monatigen Kurs und zum Kennenlerngespräch.",
@@ -46,7 +48,8 @@
       name: "Bitte gib deinen Vor- und Nachnamen ein.",
       email: "Bitte gib eine gültige E-Mail-Adresse ein.",
       phone: "Bitte gib eine gültige Telefonnummer ein, z. B. +41 79 123 45 67.",
-      privacy: "Um die Anfrage zu senden, musst du die Datenschutzerklärung akzeptieren."
+      privacy: "Um die Anfrage zu senden, musst du die Datenschutzerklärung akzeptieren.",
+      exp: "Bitte wähle dein Erfahrungsniveau."
     },
     fr: {
       wa: "Bonjour, j'ai vu la Keyo Academy et j'aimerais des informations sur le parcours de 8 mois et l'entretien de présentation.",
@@ -59,7 +62,8 @@
       name: "Indique ton prénom et ton nom.",
       email: "Indique une adresse email valide.",
       phone: "Indique un numéro de téléphone valide, ex. +41 79 123 45 67.",
-      privacy: "Pour envoyer la demande, tu dois accepter la politique de confidentialité."
+      privacy: "Pour envoyer la demande, tu dois accepter la politique de confidentialité.",
+      exp: "Choisis ton niveau d'expérience."
     }
   };
 
@@ -113,11 +117,12 @@
 
   function validate(f) {
     var bad = [];
-    var name = f.elements.nome, email = f.elements.email, phone = f.elements.telefono, privacy = f.elements.privacy;
+    var name = f.elements.nome, email = f.elements.email, phone = f.elements.telefono, exp = f.elements.esperienza, privacy = f.elements.privacy;
     var checks = [
       [name, name.value.trim().length >= 2, "name"],
       [email, /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim()), "email"],
       [phone, digitsOk(phone.value.trim()), "phone"],
+      [exp, !!exp.value, "exp"],
       [privacy, privacy.checked, "privacy"]
     ];
     checks.forEach(function (c) {
@@ -153,7 +158,7 @@
       if (e.target.closest(".has-error")) setFieldError(e.target, "");
     });
     f.addEventListener("change", function (e) {
-      if (e.target.name === "privacy" && e.target.checked) setFieldError(e.target, "");
+      if ((e.target.name === "privacy" && e.target.checked) || (e.target.name === "esperienza" && e.target.value)) setFieldError(e.target, "");
     });
 
     function showStatus(kind, html) {
