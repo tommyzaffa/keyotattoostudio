@@ -134,12 +134,13 @@
 
   function fillHidden(f, eventId) {
     var attr = (window.keyoAttribution && window.keyoAttribution()) || {};
+    var clean = window.keyoCleanUrl || function (u) { return u; }; // toglie fbclid se manca il consenso
     var now = new Date();
     var set = function (n, v) { if (f.elements[n]) f.elements[n].value = v == null ? "" : String(v); };
     ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "fbclid"].forEach(function (k) { set(k, attr[k] || ""); });
     set("pagina_di_atterraggio", attr.landing_page || "");
-    set("referrer", attr.referrer || document.referrer || "");
-    set("pagina_modulo", location.href.split("#")[0]);
+    set("referrer", attr.referrer || clean(document.referrer) || "");
+    set("pagina_modulo", clean(location.href.split("#")[0]));
     set("dispositivo", deviceInfo());
     set("lingua", lang() + " (browser: " + (navigator.language || "?") + ")");
     set("inviato_il", now.toLocaleString("it-CH", { timeZone: "Europe/Zurich" }) + " (" + now.toISOString() + ")");

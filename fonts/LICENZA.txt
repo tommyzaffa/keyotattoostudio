@@ -1,0 +1,6 @@
+Font ospitati sul sito, versioni web distribuite da Google Fonts.
+
+Archivo        - The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+JetBrains Mono - The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+Entrambi con licenza SIL Open Font License, Version 1.1: https://openfontlicense.org

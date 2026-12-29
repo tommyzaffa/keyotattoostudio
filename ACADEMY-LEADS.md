@@ -41,6 +41,13 @@ Antispam: campo invisibile `_gotcha` (Formspree scarta gli invii che lo compilan
 | Modulo inviato | `Lead` | **solo** dopo risposta positiva di Formspree, con `eventID` uguale al campo `event_id` della richiesta |
 
 Nessun nome, email o telefono viene inviato a Meta. Se il visitatore rifiuta, il Pixel non viene caricato.
+La raccolta automatica del Pixel (`autoConfig`) è spenta: partono solo gli eventi della tabella.
+
+**Senza consenso** la richiesta porta comunque gli UTM presenti nell'indirizzo della pagina del modulo, ma non `fbclid`,
+e l'origine non viene ricordata passando da una pagina all'altra.
+
+**Regole del banner, da non togliere:** nominare Meta e lo scopo, «Rifiuta» e «Accetta» identici, link alle «Preferenze cookie» su ogni pagina.
+Se cambia ciò a cui si acconsente, aumentare la versione di `CONSENT_KEY` e aggiornare la privacy (`pp.*` in `js/main.js`, 4 lingue, e `privacy.html`).
 
 Non incluso: **Conversions API** lato server. GitHub Pages non esegue codice server: serve un piccolo
 servizio esterno (es. Cloudflare Worker). L'`event_id` è già generato per la deduplicazione futura.
