@@ -120,10 +120,10 @@
 
   /* ---------------- Banner consenso ---------------- */
   var TXT = {
-    it: { text: "Solo con il tuo consenso usiamo i cookie di Meta per capire quante persone ci contattano dopo aver visto le nostre inserzioni su Facebook e Instagram.", accept: "Accetta", reject: "Rifiuta", more: "Privacy Policy" },
-    en: { text: "Only with your consent, we use Meta cookies to understand how many people contact us after seeing our ads on Facebook and Instagram.", accept: "Accept", reject: "Decline", more: "Privacy Policy" },
-    de: { text: "Nur mit deiner Einwilligung verwenden wir Cookies von Meta, um zu verstehen, wie viele Personen uns nach unseren Anzeigen auf Facebook und Instagram kontaktieren.", accept: "Akzeptieren", reject: "Ablehnen", more: "Datenschutz" },
-    fr: { text: "Uniquement avec ton accord, nous utilisons les cookies de Meta pour savoir combien de personnes nous contactent après avoir vu nos publicités sur Facebook et Instagram.", accept: "Accepter", reject: "Refuser", more: "Confidentialité" }
+    it: { text: "Questo sito utilizza i cookie per misurare l'efficacia delle nostre inserzioni. Puoi accettarli o rifiutarli.", accept: "Accetta tutti", reject: "Rifiuta", more: "Privacy Policy" },
+    en: { text: "This website uses cookies to measure the effectiveness of our ads. You can accept or decline them.", accept: "Accept all", reject: "Decline", more: "Privacy Policy" },
+    de: { text: "Diese Website verwendet Cookies, um die Wirksamkeit unserer Anzeigen zu messen. Du kannst sie akzeptieren oder ablehnen.", accept: "Alle akzeptieren", reject: "Ablehnen", more: "Datenschutz" },
+    fr: { text: "Ce site utilise des cookies pour mesurer l'efficacité de nos publicités. Tu peux les accepter ou les refuser.", accept: "Tout accepter", reject: "Refuser", more: "Confidentialité" }
   };
   function lang() {
     var l = (document.documentElement.getAttribute("lang") || "it").slice(0, 2);
@@ -142,13 +142,12 @@
     banner.setAttribute("aria-live", "polite");
     banner.setAttribute("aria-label", "Cookie");
     banner.innerHTML =
-      '<p class="consent-text"></p>' +
+      '<p class="consent-text"><span class="consent-msg"></span> <a class="consent-more" href="/privacy.html"></a></p>' +
       '<div class="consent-actions">' +
-      '<button type="button" class="ac-btn consent-reject"></button>' +
-      '<button type="button" class="ac-btn consent-accept"></button>' +
-      '</div>' +
-      '<a class="consent-more" href="/privacy.html"></a>';
-    banner.querySelector(".consent-text").textContent = t.text;
+      '<button type="button" class="consent-reject"></button>' +
+      '<button type="button" class="consent-accept"></button>' +
+      '</div>';
+    banner.querySelector(".consent-msg").textContent = t.text;
     banner.querySelector(".consent-accept").textContent = t.accept;
     banner.querySelector(".consent-reject").textContent = t.reject;
     banner.querySelector(".consent-more").textContent = t.more;
