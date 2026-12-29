@@ -848,3 +848,5 @@ body.has-consent-banner .ac-sticky-cta { display: none; }
 .ac-results li { display: flex; flex-direction: column; gap: 8px; }
 .ac-results li strong { font-size: 21px; font-weight: 800; color: var(--gold); line-height: 1.2; }
 .ac-results li span { font-size: 16px; color: #c8c8c8; }
+.ac-proof-hi { display: block; margin-bottom: 6px; font-weight: 700; }
+.ac-proof-hi .ac-gift:not(a) { text-decoration: none; }
