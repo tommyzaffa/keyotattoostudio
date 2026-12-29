@@ -824,3 +824,13 @@ body.has-consent-banner .ac-sticky-cta { display: none; }
 .req { color: #c9a55a; font-weight: 700; margin-left: 2px; }
 .ac-form-req { margin: 0 0 4px; font-size: 13px; color: #a8a8a8; }
 .ac-form .field select:invalid { color: #8a8a8a; }
+
+/* Kit in regalo e nota materiale */
+.ac-gift { color: var(--gold); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.ac-hero-copy .ac-text strong, .ac-gift { color: var(--gold); }
+.ac-card--kit { flex: 1 1 100%; }
+.ac-kit { margin: 4px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.ac-kit li { padding-left: 28px; position: relative; }
+.ac-kit li::before { content: "—"; position: absolute; left: 0; color: var(--gold); }
+.ac-kit .ac-kit-main { font-size: 1.2em; font-weight: 800; color: #fff; }
+.ac-inc-note { margin: 18px 0 0; font-size: 13px; line-height: 1.6; color: #9a9a9a; max-width: 720px; }
