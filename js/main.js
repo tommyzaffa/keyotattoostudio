@@ -328,7 +328,7 @@
     "ac.form.email": { it: "Email <span class=\"req\" aria-hidden=\"true\">*</span>", en: "Email <span class=\"req\" aria-hidden=\"true\">*</span>", de: "E-Mail <span class=\"req\" aria-hidden=\"true\">*</span>", fr: "E-mail <span class=\"req\" aria-hidden=\"true\">*</span>" },
     "ac.form.exp.choose": { it: "Seleziona il tuo livello", en: "Select your level", de: "Wähle dein Niveau", fr: "Choisis ton niveau" },
     "ac.form.reqnote": { it: "I campi con * sono obbligatori.", en: "Fields marked * are required.", de: "Mit * markierte Felder sind Pflichtfelder.", fr: "Les champs marqués * sont obligatoires." },
-    "ac.form.note": { it: "Ti ricontattiamo entro 2 giorni lavorativi, via email, per fissare il colloquio conoscitivo. Nessun impegno.", en: "We'll get back to you within 2 working days, by email, to set up the introductory interview. No commitment.", de: "Wir melden uns innerhalb von 2 Werktagen per E-Mail, um das Kennenlerngespräch zu vereinbaren. Unverbindlich.", fr: "Nous te recontactons sous 2 jours ouvrables, par email, pour fixer l'entretien de présentation. Sans engagement." },
+    "ac.form.note": { it: "Ti ricontattiamo via email per fissare il colloquio conoscitivo. Nessun impegno.", en: "We'll get back to you by email to set up the introductory interview. No commitment.", de: "Wir melden uns per E-Mail, um das Kennenlerngespräch zu vereinbaren. Unverbindlich.", fr: "Nous te recontactons par email pour fixer l'entretien de présentation. Sans engagement." },
     "ac.form.submit": { it: "Richiedi il colloquio conoscitivo", en: "Request the introductory interview", de: "Kennenlerngespräch anfragen", fr: "Demander l'entretien" }
   };
   const STATUS = {
