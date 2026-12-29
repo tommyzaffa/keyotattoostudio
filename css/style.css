@@ -843,3 +843,8 @@ body.has-consent-banner .ac-sticky-cta { display: none; }
 .ac-price p { margin: 0; color: #bdbdbd; font-size: 15px; line-height: 1.55; }
 .ac-cost-copy { min-width: 0; max-width: 100%; }
 @media (max-width: 700px) { .ac-cost-copy { flex-basis: 100%; } .ac-prices { grid-template-columns: 1fr; } }
+
+/* Punti chiave dell'Academy */
+.ac-results li { display: flex; flex-direction: column; gap: 8px; }
+.ac-results li strong { font-size: 21px; font-weight: 800; color: var(--gold); line-height: 1.2; }
+.ac-results li span { font-size: 16px; color: #c8c8c8; }
