@@ -10,10 +10,10 @@
 
   var MSG = {
     it: {
-      wa: "Ciao, ho visto la Keyo Academy e vorrei informazioni sul percorso di 8 mesi e sul colloquio conoscitivo.",
+      wa: "Ciao, ho visto la Keyo Academy e vorrei fissare un colloquio conoscitivo per avere informazioni sul percorso.",
       sending: "Invio in corso…",
       sent: "Richiesta inviata ✓",
-      ok: "<strong>Grazie per averci contattato!</strong> Ci faremo sentire il prima possibile.",
+      ok: "<strong>Grazie per averci contattato!</strong> Ti ricontatteremo il prima possibile per fissare il colloquio conoscitivo.",
       again: "Invia un'altra richiesta",
       err: "<strong>Invio non riuscito.</strong> Riprova tra qualche istante oppure scrivici su <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\" data-track-contact=\"form-error\">WhatsApp</a> o chiamaci al {phone}.",
       errFields: "Controlla i campi evidenziati.",
@@ -24,10 +24,10 @@
       exp: "Seleziona il tuo livello di esperienza."
     },
     en: {
-      wa: "Hi, I saw the Keyo Academy and I'd like information about the 8-month program and the introductory interview.",
+      wa: "Hi, I saw the Keyo Academy and I'd like to book an introductory interview to learn more about the program.",
       sending: "Sending…",
       sent: "Request sent ✓",
-      ok: "<strong>Thank you for contacting us!</strong> We'll be in touch as soon as possible.",
+      ok: "<strong>Thank you for contacting us!</strong> We'll get back to you as soon as possible to book the introductory interview.",
       again: "Send another request",
       err: "<strong>Sending failed.</strong> Please try again in a moment or message us on <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\" data-track-contact=\"form-error\">WhatsApp</a> or call {phone}.",
       errFields: "Please check the highlighted fields.",
@@ -38,10 +38,10 @@
       exp: "Please select your experience level."
     },
     de: {
-      wa: "Hallo, ich habe die Keyo Academy gesehen und hätte gerne Infos zum 8-monatigen Kurs und zum Kennenlerngespräch.",
+      wa: "Hallo, ich habe die Keyo Academy gesehen und möchte ein Kennenlerngespräch vereinbaren, um mehr über den Kurs zu erfahren.",
       sending: "Wird gesendet…",
       sent: "Anfrage gesendet ✓",
-      ok: "<strong>Danke für deine Nachricht!</strong> Wir melden uns so bald wie möglich.",
+      ok: "<strong>Danke für deine Nachricht!</strong> Wir melden uns so bald wie möglich, um das Kennenlerngespräch zu vereinbaren.",
       again: "Weitere Anfrage senden",
       err: "<strong>Senden fehlgeschlagen.</strong> Versuch es gleich nochmal oder schreib uns auf <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\" data-track-contact=\"form-error\">WhatsApp</a> bzw. ruf an: {phone}.",
       errFields: "Bitte prüfe die markierten Felder.",
@@ -52,10 +52,10 @@
       exp: "Bitte wähle dein Erfahrungsniveau."
     },
     fr: {
-      wa: "Bonjour, j'ai vu la Keyo Academy et j'aimerais des informations sur le parcours de 8 mois et l'entretien de présentation.",
+      wa: "Bonjour, j'ai vu la Keyo Academy et j'aimerais fixer un entretien de présentation pour en savoir plus sur le parcours.",
       sending: "Envoi en cours…",
       sent: "Demande envoyée ✓",
-      ok: "<strong>Merci de nous avoir contactés !</strong> Nous reviendrons vers toi au plus vite.",
+      ok: "<strong>Merci de nous avoir contactés !</strong> Nous te recontacterons au plus vite pour fixer l'entretien de présentation.",
       again: "Envoyer une autre demande",
       err: "<strong>L'envoi a échoué.</strong> Réessaie dans un instant ou écris-nous sur <a href=\"{wa}\" target=\"_blank\" rel=\"noopener\" data-track-contact=\"form-error\">WhatsApp</a> ou appelle le {phone}.",
       errFields: "Vérifie les champs signalés.",
