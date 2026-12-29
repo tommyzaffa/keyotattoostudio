@@ -333,6 +333,7 @@
     "ac.form.email": { it: "Email <span class=\"req\" aria-hidden=\"true\">*</span>", en: "Email <span class=\"req\" aria-hidden=\"true\">*</span>", de: "E-Mail <span class=\"req\" aria-hidden=\"true\">*</span>", fr: "E-mail <span class=\"req\" aria-hidden=\"true\">*</span>" },
     "ac.form.exp.choose": { it: "Seleziona il tuo livello", en: "Select your level", de: "Wähle dein Niveau", fr: "Choisis ton niveau" },
     "ac.form.reqnote": { it: "I campi con * sono obbligatori.", en: "Fields marked * are required.", de: "Mit * markierte Felder sind Pflichtfelder.", fr: "Les champs marqués * sont obligatoires." },
+    "ac.form.note": { it: "Ti ricontattiamo entro un giorno lavorativo per fissare il colloquio.", en: "We'll get back to you within one working day to book the interview.", de: "Wir melden uns innerhalb eines Werktags, um das Gespräch zu vereinbaren.", fr: "Nous te recontactons sous un jour ouvrable pour fixer l'entretien." },
     "ac.form.submit": { it: "Richiedi il colloquio conoscitivo", en: "Request the introductory interview", de: "Kennenlerngespräch anfragen", fr: "Demander l'entretien" }
   };
   const STATUS = {

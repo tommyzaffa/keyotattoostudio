@@ -331,6 +331,10 @@
         <input type="text" id="cf-name" name="nome" autocomplete="name" required maxlength="120" />
       </div>
       <div class="field">
+        <label for="cf-phone" data-i18n="ac.form.phonewa">Telefono / WhatsApp <span class="req" aria-hidden="true">*</span></label>
+        <input type="tel" id="cf-phone" name="telefono" autocomplete="tel" inputmode="tel" required maxlength="30" placeholder="+41 79 123 45 67" />
+      </div>
+      <div class="field">
         <label for="cf-email" data-i18n="ac.form.email">Email <span class="req" aria-hidden="true">*</span></label>
         <input type="email" id="cf-email" name="email" autocomplete="email" inputmode="email" required maxlength="160" />
       </div>
@@ -353,6 +357,7 @@
         <label for="cf-privacy" data-i18n="ac.form.privacy"><strong>Obbligatorio:</strong> accetto che Keyo Tattoo Studio usi i miei dati per ricontattarmi sulla Keyo Academy, come descritto nella <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>. <span class="req" aria-hidden="true">*</span></label>
       </div>
       <button type="submit" class="ac-submit" id="cfSubmit" data-i18n="ac.form.submit">Richiedi il colloquio conoscitivo</button>
+      <p class="ac-form-note" data-i18n="ac.form.note">Ti ricontattiamo entro un giorno lavorativo per fissare il colloquio.</p>
       <div class="form-status" id="academyFormStatus" role="status" aria-live="polite" tabindex="-1"></div>
     </form>
   </div>
