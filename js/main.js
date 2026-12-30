@@ -61,7 +61,7 @@
     "form.style":       { it: "Stile", en: "Style", de: "Stil", fr: "Style" },
     "form.msg":         { it: "Descrivi il tuo progetto", en: "Describe your project", de: "Beschreibe dein Projekt", fr: "Décris ton projet" },
     "form.submit":      { it: "Invia richiesta", en: "Send request", de: "Anfrage senden", fr: "Envoyer la demande" },
-    "form.privacy": { it: "Inviando la richiesta accetti che usiamo i tuoi dati per risponderti, come descritto nella <a href=\"privacy.html\" target=\"_blank\" rel=\"noopener\">Privacy Policy</a>.", en: "By sending the request you agree that we use your data to reply to you, as described in the <a href=\"privacy.html\" target=\"_blank\" rel=\"noopener\">Privacy Policy</a>.", de: "Mit dem Absenden erklärst du dich einverstanden, dass wir deine Daten verwenden, um dir zu antworten, wie in der <a href=\"privacy.html\" target=\"_blank\" rel=\"noopener\">Datenschutzerklärung</a> beschrieben.", fr: "En envoyant la demande, tu acceptes que nous utilisions tes données pour te répondre, comme décrit dans la <a href=\"privacy.html\" target=\"_blank\" rel=\"noopener\">politique de confidentialité</a>." },
+    "form.privacy": { it: "Inviando la richiesta accetti che usiamo i tuoi dati per risponderti, come descritto nella <a href=\"/privacy.html\" target=\"_blank\" rel=\"noopener\">Privacy Policy</a>.", en: "By sending the request you agree that we use your data to reply to you, as described in the <a href=\"/privacy.html\" target=\"_blank\" rel=\"noopener\">Privacy Policy</a>.", de: "Mit dem Absenden erklärst du dich einverstanden, dass wir deine Daten verwenden, um dir zu antworten, wie in der <a href=\"/privacy.html\" target=\"_blank\" rel=\"noopener\">Datenschutzerklärung</a> beschrieben.", fr: "En envoyant la demande, tu acceptes que nous utilisions tes données pour te répondre, comme décrit dans la <a href=\"/privacy.html\" target=\"_blank\" rel=\"noopener\">politique de confidentialité</a>." },
     "form.opt.other":   { it: "Altro", en: "Other", de: "Andere", fr: "Autre" },
 
     "map.where":        { it: "Dove siamo", en: "Find us", de: "So findest du uns", fr: "Nous trouver" },
@@ -331,7 +331,7 @@
     "ac.hero.proof": { it: "<span class=\"ac-proof-hi\"><a href=\"#kit\" class=\"ac-gift\">Kit con macchinetta in regalo</a></span>Pratica supervisionata · 3 tatuaggi reali garantiti sotto la nostra supervisione", en: "<span class=\"ac-proof-hi\"><a href=\"#kit\" class=\"ac-gift\">Starter kit with machine as a gift</a></span>Supervised practice · 3 guaranteed real tattoos under our supervision", de: "<span class=\"ac-proof-hi\"><a href=\"#kit\" class=\"ac-gift\">Kit mit Maschine geschenkt</a></span>Betreute Praxis · 3 garantierte echte Tattoos unter unserer Aufsicht", fr: "<span class=\"ac-proof-hi\"><a href=\"#kit\" class=\"ac-gift\">Kit avec machine offert</a></span>Pratique encadrée · 3 vrais tatouages garantis sous notre supervision" },
     "ac.form.phonewa": { it: "Telefono / WhatsApp <span class=\"req\" aria-hidden=\"true\">*</span>", en: "Phone / WhatsApp <span class=\"req\" aria-hidden=\"true\">*</span>", de: "Telefon / WhatsApp <span class=\"req\" aria-hidden=\"true\">*</span>", fr: "Téléphone / WhatsApp <span class=\"req\" aria-hidden=\"true\">*</span>" },
     "ac.form.goal": { it: "Cosa vuoi ottenere dal percorso? (facoltativo)", en: "What do you want to get out of the program? (optional)", de: "Was möchtest du mit dem Kurs erreichen? (optional)", fr: "Qu'attends-tu du parcours ? (facultatif)" },
-    "ac.form.privacy": { it: "<strong>Obbligatorio:</strong> accetto che Keyo Tattoo Studio usi i miei dati per ricontattarmi sulla Keyo Academy, come descritto nella <a href=\"privacy.html\" target=\"_blank\" rel=\"noopener\">Privacy Policy</a>. <span class=\"req\" aria-hidden=\"true\">*</span>", en: "<strong>Required:</strong> I agree that Keyo Tattoo Studio may use my data to contact me about the Keyo Academy, as described in the <a href=\"privacy.html\" target=\"_blank\" rel=\"noopener\">Privacy Policy</a>. <span class=\"req\" aria-hidden=\"true\">*</span>", de: "<strong>Pflichtfeld:</strong> Ich bin einverstanden, dass Keyo Tattoo Studio meine Daten verwendet, um mich zur Keyo Academy zu kontaktieren, wie in der <a href=\"privacy.html\" target=\"_blank\" rel=\"noopener\">Datenschutzerklärung</a> beschrieben. <span class=\"req\" aria-hidden=\"true\">*</span>", fr: "<strong>Obligatoire :</strong> j'accepte que Keyo Tattoo Studio utilise mes données pour me recontacter au sujet de la Keyo Academy, comme décrit dans la <a href=\"privacy.html\" target=\"_blank\" rel=\"noopener\">politique de confidentialité</a>. <span class=\"req\" aria-hidden=\"true\">*</span>" },
+    "ac.form.privacy": { it: "<strong>Obbligatorio:</strong> accetto che Keyo Tattoo Studio usi i miei dati per ricontattarmi sulla Keyo Academy, come descritto nella <a href=\"/privacy.html\" target=\"_blank\" rel=\"noopener\">Privacy Policy</a>. <span class=\"req\" aria-hidden=\"true\">*</span>", en: "<strong>Required:</strong> I agree that Keyo Tattoo Studio may use my data to contact me about the Keyo Academy, as described in the <a href=\"/privacy.html\" target=\"_blank\" rel=\"noopener\">Privacy Policy</a>. <span class=\"req\" aria-hidden=\"true\">*</span>", de: "<strong>Pflichtfeld:</strong> Ich bin einverstanden, dass Keyo Tattoo Studio meine Daten verwendet, um mich zur Keyo Academy zu kontaktieren, wie in der <a href=\"/privacy.html\" target=\"_blank\" rel=\"noopener\">Datenschutzerklärung</a> beschrieben. <span class=\"req\" aria-hidden=\"true\">*</span>", fr: "<strong>Obligatoire :</strong> j'accepte que Keyo Tattoo Studio utilise mes données pour me recontacter au sujet de la Keyo Academy, comme décrit dans la <a href=\"/privacy.html\" target=\"_blank\" rel=\"noopener\">politique de confidentialité</a>. <span class=\"req\" aria-hidden=\"true\">*</span>" },
     "ac.form.email": { it: "Email <span class=\"req\" aria-hidden=\"true\">*</span>", en: "Email <span class=\"req\" aria-hidden=\"true\">*</span>", de: "E-Mail <span class=\"req\" aria-hidden=\"true\">*</span>", fr: "E-mail <span class=\"req\" aria-hidden=\"true\">*</span>" },
     "ac.form.exp.choose": { it: "Seleziona il tuo livello", en: "Select your level", de: "Wähle dein Niveau", fr: "Choisis ton niveau" },
     "ac.form.reqnote": { it: "I campi con * sono obbligatori.", en: "Fields marked * are required.", de: "Mit * markierte Felder sind Pflichtfelder.", fr: "Les champs marqués * sont obligatoires." },
@@ -343,7 +343,12 @@
     err: { it: "Si è verificato un errore. Riprova o scrivici su Instagram.", en: "Something went wrong. Try again or message us on Instagram.", de: "Ein Fehler ist aufgetreten. Versuch es erneut oder schreib uns auf Instagram.", fr: "Une erreur s'est produite. Réessaie ou écris-nous sur Instagram." }
   };
   const LANGS = ["it", "en", "de", "fr"];
+  // Pagine con lingua propria (/en/, /de/, /fr/) o solo in italiano (pagine per stile)
+  const pageLang = document.documentElement.getAttribute("data-page-lang");
+  const fixedLang = document.documentElement.hasAttribute("data-fixed-lang");
+  const isHome = !!document.querySelector('link[rel="alternate"][hreflang]');
   let currentLang = (function () {
+    if (pageLang) return pageLang;
     try { const s = localStorage.getItem("keyo-lang"); if (s && LANGS.includes(s)) return s; } catch (e) {}
     return "it";
   })();
@@ -358,11 +363,21 @@
     document.querySelectorAll(".lang-switch button").forEach((b) => {
       b.classList.toggle("active", b.getAttribute("data-lang") === lang);
     });
+    if (fixedLang) return;
     try { localStorage.setItem("keyo-lang", lang); } catch (e) {}
   }
   applyLang(currentLang);
   document.querySelectorAll(".lang-switch button").forEach((b) => {
-    b.addEventListener("click", () => applyLang(b.getAttribute("data-lang")));
+    b.addEventListener("click", () => {
+      const lang = b.getAttribute("data-lang");
+      const path = lang === "it" ? "/" : "/" + lang + "/";
+      if (isHome && window.location.pathname.replace(/index\.html$/, "") !== path) {
+        try { localStorage.setItem("keyo-lang", lang); } catch (e) {}
+        window.location.href = path;
+        return;
+      }
+      applyLang(lang);
+    });
   });
 
   /* -------- Google Maps: click-to-load (privacy consent) -------- */

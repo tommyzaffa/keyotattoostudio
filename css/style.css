@@ -871,3 +871,12 @@ body.has-consent-banner .ac-sticky-cta { display: none; }
 .ac-results li span { font-size: 16px; color: #c8c8c8; }
 .ac-proof-hi { display: block; margin-bottom: 6px; font-weight: 700; }
 .ac-proof-hi .ac-gift:not(a) { text-decoration: none; }
+
+/* Collegamenti e testi delle pagine per stile */
+.style-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.style-copy { max-width: 720px; margin-top: 64px; }
+.style-copy h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.25; margin: 48px 0 14px; }
+.style-copy h2:first-child { margin-top: 0; }
+.style-copy p { font-size: 17px; line-height: 1.7; color: #c8c8c8; margin: 0 0 14px; }
+.style-copy a { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.page-hero-title.style-title { white-space: normal; flex-wrap: wrap; letter-spacing: .06em; font-size: clamp(32px, 7vw, 84px); }
