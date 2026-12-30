@@ -27,6 +27,8 @@
 
     "artistsBand.sub":  { it: "talenti diversi · un'unica visione", en: "different talents · one vision", de: "verschiedene Talente · eine Vision", fr: "des talents variés · une seule vision" },
     "artists.num":      { it: "02 — Artisti", en: "02 — Artists", de: "02 — Künstler", fr: "02 — Artistes" },
+    "artists.title":    { it: "I nostri tatuatori a Locarno", en: "Our tattoo artists in Locarno", de: "Unsere Tätowierer in Locarno", fr: "Nos tatoueurs à Locarno" },
+    "gallery.title":    { it: "Tatuaggi fatti nel nostro studio", en: "Tattoos made in our studio", de: "Tattoos aus unserem Studio", fr: "Tatouages réalisés dans notre studio" },
     "artists.lead":     { it: "Quattro mani, quattro linguaggi. Scegli il tuo artista e guarda i suoi lavori.", en: "Four hands, four languages. Choose your artist and see their work.", de: "Vier Hände, vier Sprachen. Wähle deinen Künstler und sieh dir seine Arbeiten an.", fr: "Quatre mains, quatre langages. Choisis ton artiste et découvre ses œuvres." },
     "artists.viewwork": { it: "Vedi i lavori", en: "View work", de: "Arbeiten ansehen", fr: "Voir les œuvres" },
 

@@ -4,8 +4,8 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <meta name="theme-color" content="#0a0a0a" />
-<title>KEYO TATTOO STUDIO — LOCARNO CH</title>
-<meta name="description" content="Keyo Tattoo Studio — studio di tatuaggi a Locarno. Realismo, microrealismo, blackwork. Prenota un appuntamento." />
+<title>Tattoo Locarno — Keyo Tattoo Studio | Tatuaggi in Ticino</title>
+<meta name="description" content="Studio di tatuaggi a Locarno, in Ticino. Realismo, microrealismo, blackwork e colore con 4 tatuatori. Consulenza gratuita: prenota il tuo tatuaggio." />
 <link rel="canonical" href="https://keyotattoostudio.ch/" />
 <link rel="icon" href="/favicon.ico" sizes="any" />
 <link rel="icon" type="image/png" sizes="48x48" href="/img/favicon-48.png" />
@@ -15,13 +15,13 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Keyo Tattoo Studio" />
 <meta property="og:locale" content="it_CH" />
-<meta property="og:title" content="Keyo Tattoo Studio — Locarno CH" />
-<meta property="og:description" content="Studio di tatuaggi a Locarno. Realismo, microrealismo, blackwork. Prenota un appuntamento." />
+<meta property="og:title" content="Tattoo Locarno — Keyo Tattoo Studio | Tatuaggi in Ticino" />
+<meta property="og:description" content="Studio di tatuaggi a Locarno, in Ticino. Realismo, microrealismo, blackwork e colore con 4 tatuatori. Consulenza gratuita: prenota il tuo tatuaggio." />
 <meta property="og:url" content="https://keyotattoostudio.ch/" />
 <meta property="og:image" content="https://keyotattoostudio.ch/img/apple-touch-icon.png" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Keyo Tattoo Studio — Locarno CH" />
-<meta name="twitter:description" content="Studio di tatuaggi a Locarno. Realismo, microrealismo, blackwork. Prenota un appuntamento." />
+<meta name="twitter:title" content="Tattoo Locarno — Keyo Tattoo Studio | Tatuaggi in Ticino" />
+<meta name="twitter:description" content="Studio di tatuaggi a Locarno, in Ticino. Realismo, microrealismo, blackwork e colore con 4 tatuatori. Consulenza gratuita: prenota il tuo tatuaggio." />
 <meta name="twitter:image" content="https://keyotattoostudio.ch/img/apple-touch-icon.png" />
 <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="css/style.css" />
@@ -29,6 +29,7 @@
 {
   "@context": "https://schema.org",
   "@type": "TattooParlor",
+  "@id": "https://keyotattoostudio.ch/#studio",
   "name": "Keyo Tattoo Studio",
   "image": "https://keyotattoostudio.ch/img/IMG_3037-2-scaled.jpg",
   "logo": "https://keyotattoostudio.ch/img/apple-touch-icon.png",
@@ -45,14 +46,108 @@
     "addressCountry": "CH"
   },
   "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:00", "closes": "12:00" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "14:00", "closes": "18:30" }
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "10:00",
+      "closes": "12:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "14:00",
+      "closes": "18:30"
+    }
   ],
   "sameAs": [
     "https://www.instagram.com/keyo.tattoostudio/",
     "https://www.facebook.com/KEYOLOCARNO"
   ],
-  "hasMap": "https://maps.google.com/?q=Via+Al+Castello+1,+6600+Locarno"
+  "hasMap": "https://maps.google.com/?q=Via+Al+Castello+1,+6600+Locarno",
+  "foundingDate": "2019",
+  "founder": {
+    "@id": "https://keyotattoostudio.ch/artist-keyo.html#person"
+  },
+  "employee": [
+    {
+      "@type": "Person",
+      "@id": "https://keyotattoostudio.ch/artist-keyo.html#person",
+      "name": "Omar Keyo",
+      "jobTitle": "Tattoo artist",
+      "url": "https://keyotattoostudio.ch/artist-keyo.html",
+      "image": "https://keyotattoostudio.ch/img/artist-keyo.jpg",
+      "knowsAbout": [
+        "Realismo",
+        "Microrealismo",
+        "Concettuale"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/keyo.ink/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://keyotattoostudio.ch/artist-dario.html#person",
+      "name": "Dario Schiavone",
+      "jobTitle": "Tattoo artist",
+      "url": "https://keyotattoostudio.ch/artist-dario.html",
+      "image": "https://keyotattoostudio.ch/img/artist-dario.jpg",
+      "knowsAbout": [
+        "Line work",
+        "Mandala",
+        "Blackwork",
+        "Semi realism"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/dario.schiavone/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://keyotattoostudio.ch/artist-marta.html#person",
+      "name": "Marta Gardenia",
+      "jobTitle": "Tattoo artist",
+      "url": "https://keyotattoostudio.ch/artist-marta.html",
+      "image": "https://keyotattoostudio.ch/img/artist-marta.jpg",
+      "knowsAbout": [
+        "Color",
+        "Illustrativo"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/gardenia_ink_/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://keyotattoostudio.ch/artist-andrew.html#person",
+      "name": "Andrew Lead",
+      "jobTitle": "Tattoo artist",
+      "url": "https://keyotattoostudio.ch/artist-andrew.html",
+      "image": "https://keyotattoostudio.ch/img/artist-andrew.jpg",
+      "knowsAbout": [
+        "Black & Grey",
+        "Realismo",
+        "Chicano"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/keyo.tattoostudio/"
+      ]
+    }
+  ]
 }
 </script>
 </head>
@@ -131,7 +226,7 @@
       <div class="band-overlay"></div>
       <div class="band-content">
         <div class="hero-tag">tattoo studio · locarno ch</div>
-        <h1 class="hero-title"><img src="img/logo.png" alt="Keyo" /></h1>
+        <h1 class="hero-title"><img src="img/logo.png" alt="Keyo Tattoo Studio, studio di tatuaggi a Locarno" /></h1>
         <div class="hero-meta">
           <span data-i18n="hero.meta">Tatuaggi su misura · Ogni stile, ogni storia</span>
         </div>
@@ -187,7 +282,7 @@
       <div class="section-inner">
         <div class="section-head center">
           <span class="section-num" data-i18n="artists.num">02 — Artisti</span>
-          <h2 class="section-title">Resident Artists</h2>
+          <h2 class="section-title" data-i18n="artists.title">I nostri tatuatori a Locarno</h2>
           <p class="section-lead" data-i18n="artists.lead">Quattro mani, quattro linguaggi. Scegli il tuo artista e guarda i suoi lavori.</p>
         </div>
         <div class="artists-grid">
@@ -244,23 +339,23 @@
       <div class="section-inner">
         <div class="section-head">
           <span class="section-num" data-i18n="gallery.num">03 — Galleria</span>
-          <h2 class="section-title">Selected Work</h2>
+          <h2 class="section-title" data-i18n="gallery.title">Tatuaggi fatti nel nostro studio</h2>
         </div>
         <div class="gallery">
-          <div class="g-item reveal" data-src="img/IMG_3019-2.jpg"><img src="img/IMG_3019-2.jpg" alt="" loading="lazy" /></div>
-          <div class="g-item reveal" data-src="img/IMG_3020-2-scaled.jpg"><img src="img/IMG_3020-2-scaled.jpg" alt="" loading="lazy" /></div>
-          <div class="g-item reveal" data-src="img/IMG_3021-2-scaled.jpg"><img src="img/IMG_3021-2-scaled.jpg" alt="" loading="lazy" /></div>
-          <div class="g-item reveal" data-src="img/IMG_3026-2-1-scaled.jpg"><img src="img/IMG_3026-2-1-scaled.jpg" alt="" loading="lazy" /></div>
-          <div class="g-item reveal" data-src="img/IMG_3029-2.jpg"><img src="img/IMG_3029-2.jpg" alt="" loading="lazy" /></div>
-          <div class="g-item reveal" data-src="img/IMG_3036-2-scaled.jpg"><img src="img/IMG_3036-2-scaled.jpg" alt="" loading="lazy" /></div>
-          <div class="g-item reveal" data-src="img/IMG_3037-2-scaled.jpg"><img src="img/IMG_3037-2-scaled.jpg" alt="" loading="lazy" /></div>
-          <div class="g-item reveal" data-src="img/IMG_3039-2-scaled.jpg"><img src="img/IMG_3039-2-scaled.jpg" alt="" loading="lazy" /></div>
-          <div class="g-item reveal" data-src="img/IMG_3049.jpg"><img src="img/IMG_3049.jpg" alt="" loading="lazy" /></div>
-          <div class="g-item reveal" data-src="img/IMG_3053-scaled.jpg"><img src="img/IMG_3053-scaled.jpg" alt="" loading="lazy" /></div>
-          <div class="g-item reveal" data-src="img/IMG_3079.jpg"><img src="img/IMG_3079.jpg" alt="" loading="lazy" /></div>
-          <div class="g-item reveal" data-src="img/287205702_411509574404405_5741978152208792964_n.jpg"><img src="img/287205702_411509574404405_5741978152208792964_n.jpg" alt="" loading="lazy" /></div>
-          <div class="g-item reveal" data-src="img/474692783_972399624953879_659628168663353016_n.jpg"><img src="img/474692783_972399624953879_659628168663353016_n.jpg" alt="" loading="lazy" /></div>
-          <div class="g-item reveal" data-src="img/553149254_18057950735620949_5698577654058536643_n.jpg"><img src="img/553149254_18057950735620949_5698577654058536643_n.jpg" alt="" loading="lazy" /></div>
+          <div class="g-item reveal" data-src="img/IMG_3019-2.jpg"><img src="img/IMG_3019-2.jpg" alt="Tatuaggio microrealistico di un angelo con le ali sulla scapola, Keyo Tattoo Studio Locarno" loading="lazy" /></div>
+          <div class="g-item reveal" data-src="img/IMG_3020-2-scaled.jpg"><img src="img/IMG_3020-2-scaled.jpg" alt="Tatuaggio realistico sul fianco: due mani e una clessidra spezzata, Keyo Tattoo Studio Locarno" loading="lazy" /></div>
+          <div class="g-item reveal" data-src="img/IMG_3021-2-scaled.jpg"><img src="img/IMG_3021-2-scaled.jpg" alt="Tatuaggio black and grey in stile giapponese con maschera, onde e fiori sull'avambraccio, Keyo Tattoo Studio Locarno" loading="lazy" /></div>
+          <div class="g-item reveal" data-src="img/IMG_3026-2-1-scaled.jpg"><img src="img/IMG_3026-2-1-scaled.jpg" alt="Tatuaggio realistico di un lupo con stemma svizzero sull'avambraccio, Keyo Tattoo Studio Locarno" loading="lazy" /></div>
+          <div class="g-item reveal" data-src="img/IMG_3029-2.jpg"><img src="img/IMG_3029-2.jpg" alt="Tatuaggio di un serpente con pugnale e dettagli rossi sul braccio, Keyo Tattoo Studio Locarno" loading="lazy" /></div>
+          <div class="g-item reveal" data-src="img/IMG_3036-2-scaled.jpg"><img src="img/IMG_3036-2-scaled.jpg" alt="Tatuaggio realistico di un volto di donna con orologio e bussola sull'avambraccio, Keyo Tattoo Studio Locarno" loading="lazy" /></div>
+          <div class="g-item reveal" data-src="img/IMG_3037-2-scaled.jpg"><img src="img/IMG_3037-2-scaled.jpg" alt="Tatuaggio realistico di una tigre sul polpaccio, Keyo Tattoo Studio Locarno" loading="lazy" /></div>
+          <div class="g-item reveal" data-src="img/IMG_3039-2-scaled.jpg"><img src="img/IMG_3039-2-scaled.jpg" alt="Tatuaggio realistico di un lupo che cammina, sulla parte alta del braccio, Keyo Tattoo Studio Locarno" loading="lazy" /></div>
+          <div class="g-item reveal" data-src="img/IMG_3049.jpg"><img src="img/IMG_3049.jpg" alt="Tatuaggio realistico black and grey del volto di un uomo con la barba, Keyo Tattoo Studio Locarno" loading="lazy" /></div>
+          <div class="g-item reveal" data-src="img/IMG_3053-scaled.jpg"><img src="img/IMG_3053-scaled.jpg" alt="Ritratto realistico di un cane tatuato, Keyo Tattoo Studio Locarno" loading="lazy" /></div>
+          <div class="g-item reveal" data-src="img/IMG_3079.jpg"><img src="img/IMG_3079.jpg" alt="Manica realistica con tigre, volto di donna e teschio, Keyo Tattoo Studio Locarno" loading="lazy" /></div>
+          <div class="g-item reveal" data-src="img/287205702_411509574404405_5741978152208792964_n.jpg"><img src="img/287205702_411509574404405_5741978152208792964_n.jpg" alt="Tatuaggio dotwork con volto di donna e motivi geometrici sull'avambraccio, Keyo Tattoo Studio Locarno" loading="lazy" /></div>
+          <div class="g-item reveal" data-src="img/474692783_972399624953879_659628168663353016_n.jpg"><img src="img/474692783_972399624953879_659628168663353016_n.jpg" alt="Tatuaggio blackwork e dotwork con occhio realistico sull'avambraccio, Keyo Tattoo Studio Locarno" loading="lazy" /></div>
+          <div class="g-item reveal" data-src="img/553149254_18057950735620949_5698577654058536643_n.jpg"><img src="img/553149254_18057950735620949_5698577654058536643_n.jpg" alt="Tatuaggio sulla schiena con la Giustizia bendata e due scorpioni, Keyo Tattoo Studio Locarno" loading="lazy" /></div>
         </div>
       </div>
     </section>
